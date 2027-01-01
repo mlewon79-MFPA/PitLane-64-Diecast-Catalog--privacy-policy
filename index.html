@@ -1,568 +1,608 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PitLane 64: Diecast Catalog – Privacy Policy / Polityka Prywatności</title>
-    <style>
-        :root {
-            --bg: #f8fafc;
-            --card-bg: #ffffff;
-            --text: #1e293b;
-            --muted: #64748b;
-            --primary: #2563eb;
-            --primary-hover: #1d4ed8;
-            --border: #e2e8f0;
-            --code-bg: #f1f5f9;
-        }
-        * {
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.65;
-            color: var(--text);
-            background-color: var(--bg);
-            margin: 0;
-            padding: 20px 16px 60px;
-        }
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 28px 32px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-        }
-        .top-bar {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            padding-bottom: 18px;
-            margin-bottom: 24px;
-            border-bottom: 1px solid var(--border);
-        }
-        .brand {
-            font-weight: 700;
-            font-size: 1.15rem;
-            color: var(--text);
-        }
-        .lang-switcher {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-        .lang-btn {
-            background: var(--bg);
-            border: 1px solid var(--border);
-            color: var(--text);
-            padding: 6px 12px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.875rem;
-            font-weight: 600;
-            transition: all 0.15s ease;
-        }
-        .lang-btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-        }
-        .lang-btn.active {
-            background: var(--primary);
-            border-color: var(--primary);
-            color: #ffffff;
-        }
-        .lang-section {
-            display: none;
-        }
-        .lang-section.active {
-            display: block;
-        }
-        h1 {
-            font-size: 1.75rem;
-            margin-top: 0;
-            margin-bottom: 6px;
-            color: #0f172a;
-        }
-        .effective-date {
-            color: var(--muted);
-            font-size: 0.92rem;
-            margin-bottom: 20px;
-        }
-        h2 {
-            font-size: 1.2rem;
-            margin-top: 28px;
-            margin-bottom: 10px;
-            color: #0f172a;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 6px;
-        }
-        p {
-            margin-top: 0;
-            margin-bottom: 14px;
-        }
-        ul {
-            margin-top: 0;
-            margin-bottom: 16px;
-            padding-left: 22px;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        ul ul {
-            margin-top: 8px;
-            margin-bottom: 8px;
-        }
-        code {
-            background: var(--code-bg);
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-            font-size: 0.88em;
-            color: #0f172a;
-            word-break: break-word;
-        }
-        a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .footer {
-            margin-top: 36px;
-            padding-top: 16px;
-            border-top: 1px solid var(--border);
-            font-size: 0.85rem;
-            color: var(--muted);
-            text-align: center;
-        }
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px 18px;
-            }
-            h1 {
-                font-size: 1.45rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitLane 64: Diecast Catalog — Privacy Policy / Polityka Prywatności</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --badge-bg: rgba(245, 158, 11, 0.14);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .brand span {
+      color: var(--accent);
+    }
+    .lang-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-btn {
+      background: #0f172a;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+    }
+    .badge {
+      background: var(--badge-bg);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    .lang-section {
+      display: none;
+    }
+    .lang-section.active {
+      display: block;
+    }
+    h1 {
+      font-size: 1.7rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    .effective-date {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+    .intro {
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 12px;
+      color: #e2e8f0;
+    }
+    ul {
+      margin: 8px 0 14px 22px;
+      color: #e2e8f0;
+    }
+    ul ul {
+      margin-top: 8px;
+      margin-bottom: 8px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: #0f172a;
+      color: #fbbf24;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      border: 1px solid var(--border);
+    }
+    .notice-box {
+      background: rgba(15, 23, 42, 0.75);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 24px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      main {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 1.42rem;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="top-bar">
-            <div class="brand">PitLane 64: Diecast Catalog&bull; Manufaktur@Formy</div>
-            <div class="lang-switcher" role="tablist" aria-label="Language selector">
-                <button class="lang-btn active" data-lang="pl" onclick="setLang('pl')">PL</button>
-                <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
-                <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
-                <button class="lang-btn" data-lang="de" onclick="setLang('de')">DE</button>
-                <button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button>
-                <button class="lang-btn" data-lang="it" onclick="setLang('it')">IT</button>
-            </div>
+  <div class="container">
+    <header>
+      <div class="top-bar">
+        <div class="brand">PitLane <span>64</span>: Diecast Catalog</div>
+        <div class="lang-switcher" role="tablist" aria-label="Language selector">
+          <button class="lang-btn active" data-lang="pl" onclick="setLang('pl')">PL</button>
+          <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+          <button class="lang-btn" data-lang="de" onclick="setLang('de')">DE</button>
+          <button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button>
+          <button class="lang-btn" data-lang="it" onclick="setLang('it')">IT</button>
         </div>
+      </div>
+      <div class="meta-badges">
+        <span class="badge">Package: io.app.PitLane 64</span>
+        <span class="badge">Version: 1.0.3 (61)</span>
+        <span class="badge">Effective Date: 01.01.2027</span>
+        <span class="badge">Privacy by Design • 100% Offline</span>
+      </div>
+    </header>
 
-        <!-- POLSKI -->
-        <section id="sec-pl" class="lang-section active" lang="pl">
-            <h1>Polityka Prywatności aplikacji PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Data wejścia w życie:</strong> 31.12.2026</div>
-            <p>Niniejsza Polityka Prywatności określa zasady ochrony prywatności oraz przetwarzania informacji w związku z korzystaniem z aplikacji mobilnej <strong>PitLane 64: Diecast Catalog</strong> (dalej: „Aplikacja”), udostępnianej za pośredwem platformy Google Play.</p>
+    <main>
+      <!-- ==================== POLSKI (PL) ==================== -->
+      <article id="lang-pl" class="lang-section active" lang="pl">
+        <h1>Polityka Prywatności aplikacji PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Data wejścia w życie: 01.01.2027</div>
+        <p class="intro">Niniejsza Polityka Prywatności określa zasady ochrony prywatności oraz przetwarzania informacji w związku z korzystaniem z aplikacji mobilnej <strong>PitLane 64: Diecast Catalog</strong> (dalej: „Aplikacja”), udostępnianej za pośrednictwem platformy Google Play.</p>
 
-            <h2>1. Informacje o Autorze i Administratorze</h2>
+        <h2>1. Informacje o Autorze i Administratorze</h2>
+        <ul>
+          <li>Właścicielem, autorem i usługodawcą Aplikacji jest <strong>Manufaktur@Formy</strong> (dalej: „Autor”).</li>
+          <li>Kontakt z Autorem w sprawach związanych z prywatnością oraz funkcjonowaniem Aplikacji odbywa się drogą elektroniczną pod adresem e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. Brak gromadzenia i przetwarzania danych osobowych</h2>
+        <p>Aplikacja <strong>PitLane 64: Diecast Catalog</strong> została zaprojektowana w modelu <em>Privacy by Design</em> (prywatność w fazie projektowania) z poszanowaniem pełnej prywatności Użytkownika. Aplikacja:</p>
+        <ul>
+          <li>nie wymaga zakładania konta, rejestracji ani logowania,</li>
+          <li>nie gromadzi, nie przechowuje ani nie przetwarza na zewnętrznych serwerach żadnych danych osobowych Użytkowników (takich jak imię, nazwisko, adres e-mail, lokalizacja GPS czy unikalne identyfikatory reklamowe urządzenia),</li>
+          <li>nie wykorzystuje narzędzi analitycznych, statystycznych ani śledzących zachowania Użytkowników,</li>
+          <li>nie wyświetla reklam i nie korzysta z zewnętrznych sieci reklamowych.</li>
+        </ul>
+
+        <h2>3. Przechowywanie i przesyłanie danych</h2>
+        <ul>
+          <li>Wszelkie bazy danych, katalogi kolekcji, listy celów, opisy modeli, zdjęcia oraz notatki wprowadzane przez Użytkownika zapisywane są wyłącznie lokalnie w pamięci urządzenia Użytkownika i stanowią jego wyłączną własność. Autor nie ma wglądu w te dane ani możliwości ingerencji w ich treść.</li>
+          <li>Wszelkie dane liczbowe dotyczące cen zakupu oraz szacunkowej wartości modeli przetwarzane w ramach lokalnych statystyk (tygodniowych, miesięcznych i rocznych) pochodzą wyłącznie z wpisów dokonanych przez Użytkownika, są obliczane lokalnie na urządzeniu i nie są nigdzie wysyłane ani weryfikowane z zewnętrznymi bazami wycen. Funkcje statystyk finansowych dostępne są wyłącznie dla kont nienadzorowanych (pełnoletnich) zgodnie z filtrem rodzinnym Google Play.</li>
+          <li>Aplikacja nie wysyła żadnych danych w tle ani samodzielnie na zewnętrzne serwery Autora lub podmiotów trzecich.</li>
+          <li>Transfer danych przez sieć Internet następuje wyłącznie w wyniku usług systemowych lub bezpośredniego, świadomego działania Użytkownika i ogranicza się do:
             <ul>
-                <li>Właścicielem, autorem i usługodawcą Aplikacji jest <strong>Manufaktur@Formy</strong> (dalej: „Autor”).</li>
-                <li>Kontakt z Autorem w sprawach związanych z prywatnością oraz funkcjonowaniem Aplikacji odbywa się drogą elektroniczną pod adresem e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+              <li>pobierania aktualizacji oprogramowania za pośrednictwem sklepu Google Play,</li>
+              <li>ręcznego wykonania przez Użytkownika funkcji eksportu lub importu pliku bazy danych do wybranej przez siebie lokalizacji,</li>
+              <li>przekazania zapytania tekstowego do domyślnej przeglądarki internetowej zainstalowanej na urządzeniu w celu wyszukania zdjęcia modelu. Funkcja ta jest dostępna wyłącznie dla kont nienadzorowanych (zastosowany filtr rodzinny zgodnie z polityką Google Play). Zapytanie do przeglądarki systemowej, w zależności od obrazu, który wyszukuje Użytkownik, składać się może z fraz lub ich połączenia: <code>[nazwa modelu]</code>, <code>[nazwa serii]</code>, <code>[nazwa kolekcji]</code>, <code>[high resolution]</code> i nie zawiera żadnych danych identyfikujących Użytkownika ani jego urządzenie. Czynność ta inicjowana jest wyłącznie na wyraźne żądanie Użytkownika, nigdy automatycznie, a dalsze przetwarzanie zapytania podlega polityce prywatności używanej przeglądarki oraz wyszukiwarki internetowej,</li>
+              <li>przekazania opcjonalnego zapytania tekstowego do domyślnej przeglądarki systemowej ułatwiającego samodzielne wyszukanie szacunkowej ceny modelu (funkcja dostępna wyłącznie dla kont nienadzorowanych). Zapytanie opiera się wyłącznie na danych z karty modelu uzupełnionych o frazy <code>„szacowana wartość cena”</code>, nie zawiera żadnych danych identyfikujących Użytkownika ani jego urządzenie, wymaga każdorazowego wyraźnego potwierdzenia przez Użytkownika i nigdy nie jest wysyłane automatycznie.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>2. Brak gromadzenia i przetwarzania danych osobowych</h2>
-            <p>Aplikacja <strong>PitLane 64: Diecast Catalog</strong> została zaprojektowana w modelu <em>Privacy by Design</em> (prywatność w fazie projektowania) z poszanowaniem pełnej prywatności Użytkownika. Aplikacja:</p>
+        <h2>4. Uprawnienia systemowe Aplikacji</h2>
+        <p>Aplikacja korzysta wyłącznie z uprawnień i mechanizmów systemowych niezbędnych do realizacji jej podstawowych funkcji:</p>
+        <ul>
+          <li><strong>Aparat (Kamera – <code>android.permission.CAMERA</code>):</strong> wykorzystywany wyłącznie na żądanie Użytkownika w celu skanowania nazw modeli z opakowań lub dodawania zdjęć do kolekcji. Obraz z aparatu przetwarzany jest wyłącznie lokalnie w pamięci urządzenia – nie jest nigdzie wysyłany ani udostępniany.</li>
+          <li><strong>Dostęp do wybranego folderu za pomocą Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>):</strong> wykorzystywany wyłącznie do obsługi lokalnej kopii zapasowej kolekcji oraz zdjęć we wskazanym przez Użytkownika katalogu (np. plik <code>pitlane64_backup.zip</code>), a także do ręcznego importu i eksportu bazy danych.
             <ul>
-                <li>nie wymaga zakładania konta, rejestracji ani logowania,</li>
-                <li>nie gromadzi, nie przechowuje ani nie przetwarza na zewnętrznych serwerach żadnych danych osobowych Użytkowników (takich jak imię, nazwisko, adres e-mail, lokalizacja GPS czy unikalne identyfikatory reklamowe urządzenia),</li>
-                <li>nie wykorzystuje narzędzi analitycznych, statystycznych ani śledzących zachowania Użytkowników,</li>
-                <li>nie wyświetla reklam i nie korzysta z zewnętrznych sieci reklamowych.</li>
+              <li><strong>Uzasadnienie użycia:</strong> Prywatne pliki aplikacji przechowywane w pamięci wewnętrznej systemu są bezpowrotnie usuwane przez system Android podczas odinstalowywania programu. Zapisywanie lokalnej kopii zapasowej w wybranym folderze zewnętrznym sprawia, że dane kolekcji i zdjęcia mogą przetrwać odinstalowanie Aplikacji, a po jej ponownej instalacji i ponownym wskazaniu tego folderu zostają automatycznie wykryte i przywrócone. Aplikacja ma dostęp wyłącznie do katalogu wybranego przez Użytkownika i nie skanuje żadnych innych plików na urządzeniu.</li>
             </ul>
+          </li>
+          <li><strong>Żądanie odinstalowania pakietów (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> wykorzystywane wyłącznie przez funkcję „Odinstaluj aplikację” dostępną w ekranie ustawień Aplikacji. Pozwala ona Użytkownikowi wygodnie zainicjować systemowy proces usunięcia <em>PitLane 64: Diecast Catalog</em> bezpośrednio z poziomu menu, dając wcześniej wybór, czy usunąć samą Aplikację z zachowaniem kopii bazy danych we wskazanym folderze, czy wyczyścić również wszystkie lokalne dane. Uprawnienie to dotyczy wyłącznie własnego pakietu Aplikacji i nie służy do usuwania żadnego innego oprogramowania.</li>
+        </ul>
 
-            <h2>3. Przechowywanie i przesyłanie danych</h2>
+        <h2>5. Bezpieczeństwo danych, kopie zapasowe i zasady dla rodzin</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Zobowiązanie do przestrzegania zasad dotyczących aplikacji dla rodzin w Google Play (Google Play Families Policy)</strong> – Aplikacja stosuje odpowiednie mechanizmy ochrony (filtr rodzinny), zapewniając bezpieczne środowisko dla młodszych użytkowników poprzez blokowanie funkcji finansowych oraz wyjść do zewnętrznej przeglądarki internetowej na kontach nadzorowanych.</div></li>
+          <li>Użytkownik zachowuje pełną kontrolę nad swoją lokalną kopią zapasową we wskazanym folderze oraz nad plikami eksportowanymi ręcznie i ponosi odpowiedzialność za zabezpieczenie swojego urządzenia.</li>
+          <li>Po wyeksportowaniu lub przeniesieniu pliku bazy danych poza urządzenie (np. na dysk w chmurze lub inne urządzenie), jego dalsze przechowywanie odbywa się poza kontrolą Aplikacji i podlega zasadom bezpieczeństwa wybranej przez Użytkownika usługi lub nośnika.</li>
+        </ul>
+
+        <h2>6. Zmiany w Polityce Prywatności</h2>
+        <p>Autor zastrzega sobie prawo do aktualizacji niniejszej Polityki Prywatności w przypadku zmian w obowiązujących przepisach prawa lub wprowadzenia nowych funkcjonalności w Aplikacji. O istotnych zmianach Użytkownicy zostaną poinformowani poprzez aktualizację dokumentu pod jego adresem publikacji oraz komunikat przy aktualizacji Aplikacji.</p>
+
+        <h2>7. Kontakt</h2>
+        <p>W przypadku jakichkolwiek pytań dotyczących niniejszej Polityki Prywatności lub sposobu działania Aplikacji prosimy o kontakt pod adresem e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
+
+      <!-- ==================== ENGLISH (EN) ==================== -->
+      <article id="lang-en" class="lang-section" lang="en">
+        <h1>Privacy Policy of PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Effective Date: 01.01.2027</div>
+        <p class="intro">This Privacy Policy defines the rules of privacy protection and information processing in connection with the use of the <strong>PitLane 64: Diecast Catalog</strong> mobile application (hereinafter: "Application"), distributed via the Google Play platform.</p>
+
+        <h2>1. Information about the Author and Administrator</h2>
+        <ul>
+          <li>The owner, author, and service provider of the Application is <strong>Manufaktur@Formy</strong> (hereinafter: "Author").</li>
+          <li>Contact with the Author regarding privacy and the operation of the Application takes place electronically via e-mail at: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. No Collection and Processing of Personal Data</h2>
+        <p>The <strong>PitLane 64: Diecast Catalog</strong> Application has been designed under the <em>Privacy by Design</em> model, respecting the full privacy of the User. The Application:</p>
+        <ul>
+          <li>does not require creating an account, registration, or logging in,</li>
+          <li>does not collect, store, or process on external servers any personal data of Users (such as first name, last name, e-mail address, GPS location, or unique advertising identifiers of the device),</li>
+          <li>does not use analytical, statistical, or user-behavior tracking tools,</li>
+          <li>does not display advertisements and does not use external advertising networks.</li>
+        </ul>
+
+        <h2>3. Data Storage and Transmission</h2>
+        <ul>
+          <li>All databases, collection catalogs, target lists, model descriptions, photos, and notes entered by the User are stored exclusively locally in the User's device memory and remain their sole property. The Author has no access to this data and no ability to interfere with its content.</li>
+          <li>All numerical data regarding purchase prices and estimated values of models processed within local statistics (weekly, monthly, and yearly) originate solely from entries made by the User, are calculated locally on the device, and are never sent anywhere or verified against external valuation databases. Financial statistics features are available exclusively to unsupervised (adult) accounts in accordance with the Google Play family filter.</li>
+          <li>The Application does not transmit any data in the background or independently to external servers of the Author or third parties.</li>
+          <li>Data transfer over the Internet occurs solely as a result of system services or a direct, conscious action by the User and is limited to:
             <ul>
-                <li>Wszelkie bazy danych, katalogi kolekcji, listy celów, opisy modeli, zdjęcia oraz notatki wprowadzane przez Użytkownika zapisywane są wyłącznie lokalnie w pamięci urządzenia Użytkownika i stanowią jego wyłączną własność. Autor nie ma wglądu w te dane ani możliwości ingerencji w ich treść.</li>
-                <li>Aplikacja nie wysyła żadnych danych w tle ani samodzielnie na zewnętrzne serwery Autora lub podmiotów trzecich.</li>
-                <li>Transfer danych przez sieć Internet następuje wyłącznie w wyniku usług systemowych lub bezpośredniego, świadomego działania Użytkownika i ogranicza się do:
-                    <ul>
-                        <li>pobierania aktualizacji oprogramowania za pośrednictwem sklepu Google Play,</li>
-                        <li>zapisu i odczytu kopii zapasowej kolekcji (<code>PitLane64_backup.zip</code>) oraz ręcznego eksportu lub importu bazy danych we wskazanym przez Użytkownika folderze,</li>
-                        <li>przekazania zapytania tekstowego do domyślnej przeglądarki internetowej zainstalowanej na urządzeniu w celu wyszukania zdjęcia modelu. Zapytanie do przeglądarki systemowej, w zależności od obrazu, który wyszukuje Użytkownik, składać się może z fraz lub ich połączenia: <code>[nazwa modelu]</code>, <code>[nazwa serii]</code>, <code>[nazwa kolekcji]</code>, <code>[high resolution]</code> i nie zawiera żadnych danych identyfikujących Użytkownika ani jego urządzenie. Czynność ta inicjowana jest wyłącznie na wyraźne żądanie Użytkownika, nigdy automatycznie, a dalsze przetwarzanie zapytania podlega polityce prywatności używanej przeglądarki oraz wyszukiwarki internetowej.</li>
-                    </ul>
-                </li>
+              <li>downloading software updates via the Google Play Store,</li>
+              <li>manual execution by the User of the database file export or import function to a location of their choice,</li>
+              <li>passing a text query to the default web browser installed on the device to search for a photo of the model. This feature is available exclusively to unsupervised accounts (family filter applied in accordance with Google Play policy). Depending on the image the User is searching for, the query to the system browser may consist of the phrases or a combination thereof: <code>[model name]</code>, <code>[series name]</code>, <code>[collection name]</code>, <code>[high resolution]</code> and contains no data identifying the User or their device. This action is initiated solely upon explicit request of the User, never automatically, and further processing of the query is subject to the privacy policy of the web browser and search engine used,</li>
+              <li>passing an optional text query to the default system browser to facilitate an independent search for the estimated price of the model (feature available exclusively to unsupervised accounts). The query is based solely on data from the model card supplemented with the phrases <code>"estimated value price"</code>, contains no data identifying the User or their device, requires explicit confirmation by the User each time, and is never sent automatically.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>4. Uprawnienia systemowe i dostęp do plików (SAF)</h2>
-            <p>Aplikacja korzysta wyłącznie z uprawnień i bezpiecznych mechanizmów systemowych niezbędnych do realizacji jej podstawowych funkcji:</p>
+        <h2>4. System Permissions of the Application</h2>
+        <p>The Application uses only the permissions and system mechanisms necessary to perform its core functions:</p>
+        <ul>
+          <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> used solely upon the User's request to scan model names from packaging or add photos to the collection. The camera image is processed exclusively locally in the device's memory – it is never sent or shared anywhere.</li>
+          <li><strong>Access to a selected folder via Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>):</strong> used exclusively to handle the local backup of the collection and photos in a directory designated by the User (e.g., the <code>pitlane64_backup.zip</code> file), as well as for manual import and export of the database.
             <ul>
-                <li><strong>Aparat (Kamera – <code>android.permission.CAMERA</code>):</strong> wykorzystywany wyłącznie na żądanie Użytkownika w celu skanowania nazw modeli z opakowań lub dodawania zdjęć do kolekcji. Obraz z aparatu przetwarzany jest wyłącznie lokalnie w pamięci urządzenia – nie jest nigdzie wysyłany ani udostępniany.</li>
-                <li><strong>Dostęp do wybranego przez Użytkownika folderu (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>):</strong> Aplikacja nie wymaga uprawnień pełnego dostępu do wszystkich plików w pamięci urządzenia. Zamiast tego wykorzystuje standardowy, bezpieczny mechanizm systemowy Android Storage Access Framework (SAF), pozwalający Użytkownikowi samodzielnie wskazać konkretny folder na urządzeniu, w którym zapisywana jest lokalna kopia zapasowa kolekcji i zdjęć (<code>PitLane64_backup.zip</code>) oraz realizowany jest eksport i import bazy danych.
-                    <ul>
-                        <li><em>Uzasadnienie użycia:</em> Prywatne pliki aplikacji przechowywane w wewnętrznej pamięci systemu są bezpowrotnie usuwane przez system Android podczas odinstalowywania programu. Zapisywanie lokalnej kopii zapasowej we wskazanym przez Użytkownika folderze sprawia, że dane kolekcji i zdjęcia mogą przetrwać odinstalowanie Aplikacji, a po jej ponownej instalacji i ponownym wskazaniu tego folderu zostają wykryte i przywrócone. Aplikacja ma dostęp wyłącznie do tego jednego, wybranego przez Użytkownika katalogu i nie skanuje żadnych innych plików na urządzeniu.</li>
-                    </ul>
-                </li>
-                <li><strong>Żądanie odinstalowania pakietów (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> wykorzystywane wyłącznie przez funkcję „Odinstaluj aplikację” dostępną w ekranie ustawień Aplikacji. Pozwala ona Użytkownikowi wygodnie zainicjować systemowy proces usunięcia <strong>PitLane 64: Diecast Catalog</strong> bezpośrednio z poziomu menu, dając wcześniej wybór, czy usunąć samą Aplikację z zachowaniem kopii bazy danych we wskazanym folderze, czy wyczyścić również wszystkie lokalne dane. Uprawnienie to dotyczy wyłącznie własnego pakietu Aplikacji i nie służy do usuwania żadnego innego oprogramowania.</li>
+              <li><strong>Justification for use:</strong> Private application files stored in internal system memory are irreversibly deleted by the Android system when the program is uninstalled. Saving a local backup in a chosen external folder ensures that collection data and photos can survive the uninstallation of the Application, and upon its reinstallation and re-selection of that folder, they are automatically detected and restored. The Application has access solely to the directory selected by the User and does not scan any other files on the device.</li>
             </ul>
+          </li>
+          <li><strong>Request package uninstallation (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> used exclusively by the "Uninstall application" feature available in the Application settings screen. It allows the User to conveniently initiate the system removal process of <em>PitLane 64: Diecast Catalog</em> directly from the menu, offering a prior choice whether to remove only the Application while preserving the database backup in the designated folder, or to also wipe all local data. This permission applies exclusively to the Application's own package and is not used to remove any other software.</li>
+        </ul>
 
-            <h2>5. Bezpieczeństwo danych i kopie zapasowe</h2>
+        <h2>5. Data Security, Backups, and Families Policy</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Commitment to comply with the Google Play Families Policy</strong> – The Application applies appropriate protection mechanisms (family filter), ensuring a safe environment for younger users by blocking financial features and exits to an external web browser on supervised accounts.</div></li>
+          <li>The User retains full control over their local backup in the designated folder and over manually exported files, and is responsible for securing their device.</li>
+          <li>Once the database file is exported or moved outside the device (e.g., to cloud storage or another device), its further storage takes place outside the control of the Application and is subject to the security rules of the service or medium chosen by the User.</li>
+        </ul>
+
+        <h2>6. Changes to the Privacy Policy</h2>
+        <p>The Author reserves the right to update this Privacy Policy in the event of changes in applicable laws or the introduction of new functionalities in the Application. Users will be informed of material changes by updating the document at its publication address and via a notice upon updating the Application.</p>
+
+        <h2>7. Contact</h2>
+        <p>If you have any questions regarding this Privacy Policy or how the Application operates, please contact us via e-mail at: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
+
+      <!-- ==================== FRANÇAIS (FR) ==================== -->
+      <article id="lang-fr" class="lang-section" lang="fr">
+        <h1>Politique de Confidentialité de l'application PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Date d'entrée en vigueur : 01.01.2027</div>
+        <p class="intro">La présente Politique de Confidentialité définit les règles de protection de la vie privée et de traitement des informations dans le cadre de l'utilisation de l'application mobile <strong>PitLane 64: Diecast Catalog</strong> (ci-après : « l'Application »), mise à disposition via la plateforme Google Play.</p>
+
+        <h2>1. Informations sur l'Auteur et le Responsable</h2>
+        <ul>
+          <li>Le propriétaire, l'auteur et le prestataire de services de l'Application est <strong>Manufaktur@Formy</strong> (ci-après : « l'Auteur »).</li>
+          <li>Le contact avec l'Auteur pour les questions liées à la confidentialité et au fonctionnement de l'Application s'effectue par voie électronique à l'adresse e-mail : <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. Absence de collecte et de traitement de données personnelles</h2>
+        <p>L'Application <strong>PitLane 64: Diecast Catalog</strong> a été conçue selon le modèle <em>Privacy by Design</em> (protection de la vie privée dès la conception) dans le respect total de la confidentialité de l'Utilisateur. L'Application :</p>
+        <ul>
+          <li>ne nécessite pas la création d'un compte, d'inscription ni de connexion,</li>
+          <li>ne collecte, ne conserve ni ne traite sur des serveurs externes aucune donnée personnelle des Utilisateurs (telle que nom, prénom, adresse e-mail, localisation GPS ou identifiants publicitaires uniques de l'appareil),</li>
+          <li>n'utilise aucun outil d'analyse, de statistique ou de suivi du comportement des Utilisateurs,</li>
+          <li>n'affiche pas de publicités et n'utilise pas de réseaux publicitaires externes.</li>
+        </ul>
+
+        <h2>3. Stockage et transmission des données</h2>
+        <ul>
+          <li>Toutes les bases de données, catalogues de collections, listes d'objectifs, descriptions de modèles, photos et notes saisis par l'Utilisateur sont enregistrés exclusivement localement dans la mémoire de l'appareil de l'Utilisateur et constituent sa propriété exclusive. L'Auteur n'a aucun accès à ces données ni aucune possibilité d'intervenir sur leur contenu.</li>
+          <li>Toutes les données chiffrées relatives aux prix d'achat et à la valeur estimée des modèles traitées dans le cadre des statistiques locales (hebdomadaires, mensuelles et annuelles) proviennent uniquement des saisies effectuées par l'Utilisateur, sont calculées localement sur l'appareil et ne sont envoyées nulle part ni vérifiées auprès de bases d'évaluation externes. Les fonctions de statistiques financières sont accessibles exclusivement aux comptes non supervisés (majeurs) conformément au filtre familial Google Play.</li>
+          <li>L'Application n'envoie aucune donnée en arrière-plan ni de manière autonome vers des serveurs externes de l'Auteur ou de tiers.</li>
+          <li>Le transfert de données via le réseau Internet intervient uniquement à la suite de services système ou d'une action directe et consciente de l'Utilisateur et se limite à :
             <ul>
-                <li>Użytkownik zachowuje pełną kontrolę nad swoją lokalną kopią zapasową we wskazanym przez siebie folderze oraz nad plikami eksportowanymi ręcznie i ponosi odpowiedzialność za zabezpieczenie swojego urządzenia.</li>
-                <li>Po wyeksportowaniu lub przeniesieniu pliku bazy danych poza urządzenie (np. na dysk w chmurze lub inne urządzenie), jego dalsze przechowywanie odbywa się poza kontrolą Aplikacji i podlega zasadom bezpieczeństwa wybranej przez Użytkownika usługi lub nośnika.</li>
-                <li><strong>Zobowiązanie do przestrzegania zasad dotyczących aplikacji dla rodzin w Google Play:</strong> Autor zobowiązuje się do pełnego przestrzegania zasad programu „Dla rodziny” w Google Play (Google Play Families Policy). Aplikacja <strong>PitLane 64: Diecast Catalog</strong> jest bezpieczna dla użytkowników w każdym wieku, w tym dzieci i rodzin – nie gromadzi, nie przetwarza ani nie udostępnia żadnych danych osobowych dzieci ani innych użytkowników, nie wyświetla reklam oraz nie zawiera żadnych nieodpowiednich treści.</li>
+              <li>le téléchargement des mises à jour du logiciel via la boutique Google Play,</li>
+              <li>l'exécution manuelle par l'Utilisateur de la fonction d'exportation ou d'importation du fichier de base de données vers l'emplacement de son choix,</li>
+              <li>la transmission d'une requête textuelle au navigateur web par défaut installé sur l'appareil afin de rechercher une photo du modèle. Cette fonction est accessible exclusivement aux comptes non supervisés (filtre familial appliqué conformément à la politique de Google Play). La requête vers le navigateur système, selon l'image recherchée par l'Utilisateur, peut se composer des expressions ou de leur combinaison : <code>[nom du modèle]</code>, <code>[nom de la série]</code>, <code>[nom de la collection]</code>, <code>[high resolution]</code> et ne contient aucune donnée identifiant l'Utilisateur ou son appareil. Cette action est déclenchée uniquement à la demande explicite de l'Utilisateur, jamais automatiquement, et le traitement ultérieur de la requête est soumis à la politique de confidentialité du navigateur et du moteur de recherche utilisés,</li>
+              <li>la transmission d'une requête textuelle optionnelle au navigateur système par défaut facilitant la recherche autonome du prix estimé du modèle (fonction accessible exclusivement aux comptes non supervisés). La requête repose uniquement sur les données de la fiche du modèle complétées par les termes <code>« valeur estimée prix »</code>, ne contient aucune donnée identifiant l'Utilisateur ou son appareil, nécessite à chaque fois une confirmation explicite de l'Utilisateur et n'est jamais envoyée automatiquement.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>6. Zmiany w Polityce Prywatności</h2>
-            <p>Autor zastrzega sobie prawo do aktualizacji niniejszej Polityki Prywatności w przypadku zmian w obowiązujących przepisach prawa lub wprowadzenia nowych funkcjonalności w Aplikacji. O istotnych zmianach Użytkownicy zostaną poinformowani poprzez aktualizację dokumentu pod jego adresem publikacji oraz komunikat przy aktualizacji Aplikacji.</p>
-
-            <h2>7. Kontakt</h2>
-            <p>W przypadku jakichkolwiek pytań dotyczących niniejszej Polityki Prywatności lub sposobu działania Aplikacji prosimy o kontakt pod adresem e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
-
-        <!-- ENGLISH -->
-        <section id="sec-en" class="lang-section" lang="en">
-            <h1>Privacy Policy for PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Effective Date:</strong> December 31, 2026</div>
-            <p>This Privacy Policy describes the rules for protecting privacy and handling information in connection with the use of the <strong>PitLane 64: Diecast Catalog</strong> mobile application (hereinafter: the "Application"), distributed via the Google Play platform.</p>
-
-            <h2>1. Author and Data Controller Information</h2>
+        <h2>4. Autorisations système de l'Application</h2>
+        <p>L'Application utilise uniquement les autorisations et mécanismes système nécessaires à la réalisation de ses fonctions essentielles :</p>
+        <ul>
+          <li><strong>Appareil photo (Caméra – <code>android.permission.CAMERA</code>) :</strong> utilisé uniquement à la demande de l'Utilisateur afin de scanner les noms des modèles sur les emballages ou d'ajouter des photos à la collection. L'image de l'appareil photo est traitée exclusivement localement dans la mémoire de l'appareil – elle n'est envoyée ni partagée nulle part.</li>
+          <li><strong>Accès au dossier sélectionné via Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>) :</strong> utilisé uniquement pour gérer la copie de sauvegarde locale de la collection et des photos dans le répertoire indiqué par l'Utilisateur (par ex. le fichier <code>pitlane64_backup.zip</code>), ainsi que pour l'importation et l'exportation manuelles de la base de données.
             <ul>
-                <li>The owner, author, and service provider of the Application is <strong>Manufaktur@Formy</strong> (hereinafter: the "Author").</li>
-                <li>You can contact the Author regarding privacy matters and the operation of the Application via e-mail at: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+              <li><strong>Justification de l'utilisation :</strong> Les fichiers privés de l'application stockés dans la mémoire interne du système sont irrémédiablement supprimés par le système Android lors de la désinstallation du programme. L'enregistrement d'une copie de sauvegarde locale dans un dossier externe choisi permet aux données de la collection et aux photos de survivre à la désinstallation de l'Application et, après sa réinstallation et une nouvelle sélection de ce dossier, d'être automatiquement détectés et restaurés. L'Application a accès uniquement au répertoire sélectionné par l'Utilisateur et ne scanne aucun autre fichier sur l'appareil.</li>
             </ul>
+          </li>
+          <li><strong>Demande de désinstallation de paquets (<code>android.permission.REQUEST_DELETE_PACKAGES</code>) :</strong> utilisée uniquement par la fonction « Désinstaller l'application » disponible sur l'écran des paramètres de l'Application. Elle permet à l'Utilisateur de lancer facilement le processus système de suppression de <em>PitLane 64: Diecast Catalog</em> directement depuis le menu, en offrant au préalable le choix de supprimer uniquement l'Application tout en conservant la copie de la base de données dans le dossier indiqué, ou d'effacer également toutes les données locales. Cette autorisation concerne exclusivement le propre paquet de l'Application et ne sert à supprimer aucun autre logiciel.</li>
+        </ul>
 
-            <h2>2. No Collection or Processing of Personal Data</h2>
-            <p>The <strong>PitLane 64: Diecast Catalog</strong> Application has been designed under the <em>Privacy by Design</em> principle with full respect for User privacy. The Application:</p>
+        <h2>5. Sécurité des données, sauvegardes et règles pour les familles</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Engagement à respecter les règles relatives aux applications pour les familles sur Google Play (Google Play Families Policy)</strong> – L'Application applique des mécanismes de protection appropriés (filtre familial), garantissant un environnement sûr pour les jeunes utilisateurs en bloquant les fonctions financières ainsi que les sorties vers un navigateur web externe sur les comptes supervisés.</div></li>
+          <li>L'Utilisateur conserve un contrôle total sur sa copie de sauvegarde locale dans le dossier indiqué ainsi que sur les fichiers exportés manuellement et assume la responsabilité de la sécurisation de son appareil.</li>
+          <li>Après l'exportation ou le transfert du fichier de base de données hors de l'appareil (par ex. vers un disque cloud ou un autre appareil), sa conservation ultérieure s'effectue hors du contrôle de l'Application et est soumise aux règles de sécurité du service ou du support choisi par l'Utilisateur.</li>
+        </ul>
+
+        <h2>6. Modifications de la Politique de Confidentialité</h2>
+        <p>L'Auteur se réserve le droit de mettre à jour la présente Politique de Confidentialité en cas de modification des dispositions légales en vigueur ou d'introduction de nouvelles fonctionnalités dans l'Application. Les Utilisateurs seront informés des modifications importantes par la mise à jour du document à son adresse de publication et par une notification lors de la mise à jour de l'Application.</p>
+
+        <h2>7. Contact</h2>
+        <p>Pour toute question concernant la présente Politique de Confidentialité ou le mode de fonctionnement de l'Application, veuillez nous contacter à l'adresse e-mail : <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
+
+      <!-- ==================== DEUTSCH (DE) ==================== -->
+      <article id="lang-de" class="lang-section" lang="de">
+        <h1>Datenschutzerklärung der Anwendung PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Datum des Inkrafttretens: 01.01.2027</div>
+        <p class="intro">Diese Datenschutzerklärung legt die Grundsätze des Datenschutzes und der Informationsverarbeitung im Zusammenhang mit der Nutzung der mobilen Anwendung <strong>PitLane 64: Diecast Catalog</strong> (im Folgenden: „Anwendung“) fest, die über die Plattform Google Play bereitgestellt wird.</p>
+
+        <h2>1. Informationen über den Autor und Verantwortlichen</h2>
+        <ul>
+          <li>Eigentümer, Autor und Diensteanbieter der Anwendung ist <strong>Manufaktur@Formy</strong> (im Folgenden: „Autor“).</li>
+          <li>Die Kontaktaufnahme mit dem Autor in Angelegenheiten, die den Datenschutz und die Funktionsweise der Anwendung betreffen, erfolgt elektronisch per E-Mail an: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. Keine Erhebung und Verarbeitung personenbezogener Daten</h2>
+        <p>Die Anwendung <strong>PitLane 64: Diecast Catalog</strong> wurde nach dem Modell <em>Privacy by Design</em> (Datenschutz durch Technikgestaltung) unter Wahrung der vollen Privatsphäre des Nutzers entwickelt. Die Anwendung:</p>
+        <ul>
+          <li>erfordert keine Kontoerstellung, Registrierung oder Anmeldung,</li>
+          <li>erhebt, speichert oder verarbeitet auf externen Servern keinerlei personenbezogene Daten der Nutzer (wie Vorname, Nachname, E-Mail-Adresse, GPS-Standort oder eindeutige Werbe-IDs des Geräts),</li>
+          <li>verwendet keine Analyse-, Statistik- oder Tracking-Tools zur Verfolgung des Nutzerverhaltens,</li>
+          <li>zeigt keine Werbung an und nutzt keine externen Werbenetzwerke.</li>
+        </ul>
+
+        <h2>3. Speicherung und Übermittlung von Daten</h2>
+        <ul>
+          <li>Sämtliche vom Nutzer eingegebenen Datenbanken, Sammlungskataloge, Ziellisten, Modellbeschreibungen, Fotos und Notizen werden ausschließlich lokal im Gerätespeicher des Nutzers gespeichert und sind dessen alleiniges Eigentum. Der Autor hat weder Einblick in diese Daten noch die Möglichkeit, in deren Inhalt einzugreifen.</li>
+          <li>Sämtliche im Rahmen lokaler Statistiken (wöchentlich, monatlich und jährlich) verarbeiteten Zahlendaten zu Kaufpreisen und Schätzwerten der Modelle stammen ausschließlich aus Eingaben des Nutzers, werden lokal auf dem Gerät berechnet und nirgendwohin gesendet oder mit externen Bewertungsdatenbanken abgeglichen. Finanzstatistikfunktionen stehen gemäß dem Google Play-Familienfilter ausschließlich unbeaufsichtigten (volljährigen) Konten zur Verfügung.</li>
+          <li>Die Anwendung sendet keinerlei Daten im Hintergrund oder selbstständig an externe Server des Autors oder Dritter.</li>
+          <li>Eine Datenübertragung über das Internet erfolgt ausschließlich infolge von Systemdiensten oder einer direkten, bewussten Handlung des Nutzers und beschränkt sich auf:
             <ul>
-                <li>does not require account creation, registration, or login,</li>
-                <li>does not collect, store, or process any personal data of Users on external servers (such as names, e-mail addresses, GPS location, or unique device advertising identifiers),</li>
-                <li>does not use analytics, statistical, or user behavior tracking tools,</li>
-                <li>does not display advertisements and does not integrate with external ad networks.</li>
+              <li>das Herunterladen von Software-Updates über den Google Play Store,</li>
+              <li>die manuelle Ausführung der Export- oder Importfunktion der Datenbankdatei durch den Nutzer an einen von ihm gewählten Speicherort,</li>
+              <li>die Übergabe einer Textsuchanfrage an den auf dem Gerät installierten Standard-Webbrowser zur Suche nach einem Modellfoto. Diese Funktion steht ausschließlich unbeaufsichtigten Konten zur Verfügung (angewendeter Familienfilter gemäß Google Play-Richtlinie). Die Suchanfrage an den Systembrowser kann je nach dem vom Nutzer gesuchten Bild aus den Begriffen oder deren Kombination bestehen: <code>[Modellname]</code>, <code>[Serienname]</code>, <code>[Kollektionsname]</code>, <code>[high resolution]</code> und enthält keinerlei Daten zur Identifizierung des Nutzers oder seines Geräts. Dieser Vorgang wird ausschließlich auf ausdrückliche Anforderung des Nutzers ausgelöst, niemals automatisch, und die weitere Verarbeitung der Anfrage unterliegt der Datenschutzerklärung des verwendeten Browsers und der Suchmaschine,</li>
+              <li>die Übergabe einer optionalen Textsuchanfrage an den Standard-Systembrowser zur Erleichterung der eigenständigen Suche nach dem geschätzten Preis des Modells (Funktion ausschließlich für unbeaufsichtigte Konten verfügbar). Die Anfrage basiert ausschließlich auf den Daten der Modellkarte, ergänzt um die Begriffe <code>„geschätzter Wert Preis“</code>, enthält keinerlei Daten zur Identifizierung des Nutzers oder seines Geräts, erfordert jedes Mal eine ausdrückliche Bestätigung durch den Nutzer und wird niemals automatisch gesendet.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>3. Data Storage and Transfer</h2>
+        <h2>4. Systemberechtigungen der Anwendung</h2>
+        <p>Die Anwendung nutzt ausschließlich Berechtigungen und Systemmechanismen, die zur Erfüllung ihrer Grundfunktionen erforderlich sind:</p>
+        <ul>
+          <li><strong>Kamera (<code>android.permission.CAMERA</code>):</strong> wird ausschließlich auf Anforderung des Nutzers verwendet, um Modellnamen von Verpackungen zu scannen oder Fotos zur Sammlung hinzuzufügen. Das Kamerabild wird ausschließlich lokal im Speicher des Geräts verarbeitet – es wird nirgendwohin gesendet oder geteilt.</li>
+          <li><strong>Zugriff auf den ausgewählten Ordner über das Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>):</strong> wird ausschließlich zur Verwaltung der lokalen Sicherungskopie der Sammlung und der Fotos in dem vom Nutzer angegebenen Verzeichnis (z. B. Datei <code>pitlane64_backup.zip</code>) sowie zum manuellen Import und Export der Datenbank verwendet.
             <ul>
-                <li>All databases, collection catalogs, target lists, model descriptions, photos, and notes entered by the User are stored exclusively locally in the User's device memory and remain the sole property of the User. The Author has no access to this data and cannot interfere with its content.</li>
-                <li>The Application does not transmit any data in the background or autonomously to external servers of the Author or third parties.</li>
-                <li>Data transfers over the Internet occur solely as a result of system services or direct, conscious action by the User and are limited to:
-                    <ul>
-                        <li>downloading software updates via the Google Play Store,</li>
-                        <li>saving and reading the collection backup file (<code>PitLane64_backup.zip</code>) as well as manually exporting or importing the database within a folder selected by the User,</li>
-                        <li>passing a text search query to the default web browser installed on the device to search for a photo of the model. Depending on the image the User is searching for, the query to the system browser may consist of the following phrases or a combination thereof: <code>[model name]</code>, <code>[series name]</code>, <code>[collection name]</code>, <code>[high resolution]</code> and contains no data identifying the User or their device. This action is initiated solely at the User's explicit request, never automatically, and any further processing of the query is governed by the privacy policy of the respective browser and search engine.</li>
-                    </ul>
-                </li>
+              <li><strong>Begründung der Verwendung:</strong> Private Anwendungsdateien, die im internen Systemspeicher abgelegt sind, werden vom Android-System bei der Deinstallation des Programms unwiederbringlich gelöscht. Das Speichern einer lokalen Sicherungskopie in einem ausgewählten externen Ordner bewirkt, dass Sammlungsdaten und Fotos die Deinstallation der Anwendung überdauern können und nach einer Neuinstallation sowie erneuten Auswahl dieses Ordners automatisch erkannt und wiederhergestellt werden. Die Anwendung hat ausschließlich Zugriff auf das vom Nutzer ausgewählte Verzeichnis und durchsucht keine anderen Dateien auf dem Gerät.</li>
             </ul>
+          </li>
+          <li><strong>Anforderung zur Deinstallation von Paketen (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> wird ausschließlich durch die Funktion „App deinstallieren“ im Einstellungsbildschirm der Anwendung genutzt. Sie ermöglicht es dem Nutzer, den Systemprozess zum Entfernen von <em>PitLane 64: Diecast Catalog</em> bequem direkt aus dem Menü heraus zu starten, wobei zuvor die Wahl besteht, entweder nur die Anwendung unter Beibehaltung der Datenbanksicherung im angegebenen Ordner zu entfernen oder auch alle lokalen Daten zu löschen. Diese Berechtigung betrifft ausschließlich das eigene Paket der Anwendung und dient nicht zum Entfernen anderer Software.</li>
+        </ul>
 
-            <h2>4. System Permissions and File Access (SAF)</h2>
-            <p>The Application only uses permissions and secure system mechanisms strictly necessary to perform its core functions:</p>
+        <h2>5. Datensicherheit, Sicherungskopien und Richtlinien für Familien</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Verpflichtung zur Einhaltung der Google Play-Richtlinien für familienfreundliche Apps (Google Play Families Policy)</strong> – Die Anwendung wendet geeignete Schutzmechanismen (Familienfilter) an und gewährleistet eine sichere Umgebung für jüngere Nutzer, indem Finanzfunktionen sowie der Aufruf eines externen Webbrowsers auf beaufsichtigten Konten blockiert werden.</div></li>
+          <li>Der Nutzer behält die volle Kontrolle über seine lokale Sicherungskopie im angegebenen Ordner sowie über manuell exportierte Dateien und trägt die Verantwortung für die Sicherung seines Geräts.</li>
+          <li>Nach dem Exportieren oder Verschieben der Datenbankdatei außerhalb des Geräts (z. B. in einen Cloud-Speicher oder auf ein anderes Gerät) erfolgt deren weitere Speicherung außerhalb der Kontrolle der Anwendung und unterliegt den Sicherheitsbestimmungen des vom Nutzer gewählten Dienstes oder Datenträgers.</li>
+        </ul>
+
+        <h2>6. Änderungen der Datenschutzerklärung</h2>
+        <p>Der Autor behält sich das Recht vor, diese Datenschutzerklärung bei Änderungen der geltenden Rechtsvorschriften oder bei der Einführung neuer Funktionen in der Anwendung zu aktualisieren. Über wesentliche Änderungen werden die Nutzer durch Aktualisierung des Dokuments unter seiner Veröffentlichungsadresse sowie durch einen Hinweis bei der Aktualisierung der Anwendung informiert.</p>
+
+        <h2>7. Kontakt</h2>
+        <p>Bei Fragen zu dieser Datenschutzerklärung oder zur Funktionsweise der Anwendung wenden Sie sich bitte per E-Mail an: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
+
+      <!-- ==================== ESPAÑOL (ES) ==================== -->
+      <article id="lang-es" class="lang-section" lang="es">
+        <h1>Política de Privacidad de la aplicación PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Fecha de entrada en vigor: 01.01.2027</div>
+        <p class="intro">La presente Política de Privacidad establece las normas de protección de la privacidad y tratamiento de la información en relación con el uso de la aplicación móvil <strong>PitLane 64: Diecast Catalog</strong> (en adelante: «la Aplicación»), puesta a disposición a través de la plataforma Google Play.</p>
+
+        <h2>1. Información sobre el Autor y Responsable</h2>
+        <ul>
+          <li>El propietario, autor y proveedor de servicios de la Aplicación es <strong>Manufaktur@Formy</strong> (en adelante: «el Autor»).</li>
+          <li>El contacto con el Autor en asuntos relacionados con la privacidad y el funcionamiento de la Aplicación se realiza por vía electrónica en la dirección de correo electrónico: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. Ausencia de recopilación y tratamiento de datos personales</h2>
+        <p>La Aplicación <strong>PitLane 64: Diecast Catalog</strong> ha sido diseñada bajo el modelo <em>Privacy by Design</em> (privacidad desde el diseño) respetando la plena privacidad del Usuario. La Aplicación:</p>
+        <ul>
+          <li>no requiere crear una cuenta, registrarse ni iniciar sesión,</li>
+          <li>no recopila, almacena ni procesa en servidores externos ningún dato personal de los Usuarios (como nombre, apellidos, dirección de correo electrónico, ubicación GPS o identificadores publicitarios únicos del dispositivo),</li>
+          <li>no utiliza herramientas analíticas, estadísticas ni de seguimiento del comportamiento de los Usuarios,</li>
+          <li>no muestra anuncios ni utiliza redes publicitarias externas.</li>
+        </ul>
+
+        <h2>3. Almacenamiento y transmisión de datos</h2>
+        <ul>
+          <li>Todas las bases de datos, catálogos de colecciones, listas de objetivos, descripciones de modelos, fotos y notas introducidos por el Usuario se guardan exclusivamente de forma local en la memoria del dispositivo del Usuario y constituyen su propiedad exclusiva. El Autor no tiene acceso a estos datos ni posibilidad de intervenir en su contenido.</li>
+          <li>Todos los datos numéricos relativos a los precios de compra y al valor estimado de los modelos procesados en el marco de las estadísticas locales (semanales, mensuales y anuales) proceden únicamente de las entradas realizadas por el Usuario, se calculan localmente en el dispositivo y no se envían a ningún lugar ni se verifican con bases de valoración externas. Las funciones de estadísticas financieras están disponibles exclusivamente para cuentas no supervisadas (adultos) conforme al filtro familiar de Google Play.</li>
+          <li>La Aplicación no envía ningún dato en segundo plano ni de forma autónoma a servidores externos del Autor o de terceros.</li>
+          <li>La transferencia de datos a través de Internet se produce únicamente como resultado de servicios del sistema o de una acción directa y consciente del Usuario y se limita a:
             <ul>
-                <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> used solely at the User's request to scan model names from packaging or add photos to the collection. Camera images are processed strictly locally in device memory and are never transmitted or shared anywhere.</li>
-                <li><strong>User-Selected Folder Access (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>):</strong> The Application does not request broad access to all files on device storage. Instead, it uses Android's standard, privacy-friendly Storage Access Framework (SAF), allowing the User to explicitly choose a specific folder on the device where the local collection and photo backup (<code>PitLane64_backup.zip</code>) is stored and where database exports/imports take place.
-                    <ul>
-                        <li><em>Justification of use:</em> Private application files stored in internal system storage are permanently deleted by Android when the app is uninstalled. Saving a local backup in a User-selected folder ensures that collection data and photos can survive app uninstallation and be detected and restored upon reinstallation once the User selects that folder again. The Application only has access to that single chosen directory and never scans or reads any other files on the device.</li>
-                    </ul>
-                </li>
-                <li><strong>Request Delete Packages (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> used exclusively by the "Uninstall app" feature available in the Application's settings screen. It allows the User to conveniently initiate the system uninstallation process for <strong>PitLane 64: Diecast Catalog</strong> directly from the app menu, offering a prior choice to either uninstall only the Application while keeping the database backup in the selected folder, or wipe all local data as well. This permission applies solely to the Application's own package and is never used to remove any other software.</li>
+              <li>la descarga de actualizaciones de software a través de la tienda Google Play,</li>
+              <li>la ejecución manual por parte del Usuario de la función de exportación o importación del archivo de base de datos a la ubicación de su elección,</li>
+              <li>el envío de una consulta de texto al navegador web predeterminado instalado en el dispositivo con el fin de buscar una foto del modelo. Esta función está disponible exclusivamente para cuentas no supervisadas (filtro familiar aplicado conforme a la política de Google Play). La consulta al navegador del sistema, dependiendo de la imagen que busque el Usuario, puede constar de las frases o su combinación: <code>[nombre del modelo]</code>, <code>[nombre de la serie]</code>, <code>[nombre de la colección]</code>, <code>[high resolution]</code> y no contiene ningún dato que identifique al Usuario ni a su dispositivo. Esta acción se inicia únicamente a petición expresa del Usuario, nunca de forma automática, y el tratamiento posterior de la consulta está sujeto a la política de privacidad del navegador y del buscador utilizados,</li>
+              <li>el envío de una consulta de texto opcional al navegador predeterminado del sistema que facilita la búsqueda independiente del precio estimado del modelo (función disponible exclusivamente para cuentas no supervisadas). La consulta se basa únicamente en los datos de la ficha del modelo complementados con las frases <code>«valor estimado precio»</code>, no contiene ningún dato que identifique al Usuario ni a su dispositivo, requiere confirmación expresa por parte del Usuario en cada ocasión y nunca se envía automáticamente.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>5. Data Security and Backups</h2>
+        <h2>4. Permisos del sistema de la Aplicación</h2>
+        <p>La Aplicación utiliza únicamente los permisos y mecanismos del sistema necesarios para realizar sus funciones básicas:</p>
+        <ul>
+          <li><strong>Cámara (<code>android.permission.CAMERA</code>):</strong> se utiliza exclusivamente a petición del Usuario para escanear nombres de modelos desde los embalajes o añadir fotos a la colección. La imagen de la cámara se procesa exclusivamente de forma local en la memoria del dispositivo; no se envía ni se comparte en ningún lugar.</li>
+          <li><strong>Acceso a la carpeta seleccionada mediante Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>):</strong> se utiliza exclusivamente para gestionar la copia de seguridad local de la colección y las fotos en el directorio indicado por el Usuario (por ejemplo, el archivo <code>pitlane64_backup.zip</code>), así como para la importación y exportación manual de la base de datos.
             <ul>
-                <li>The User retains full control over their local backup in their chosen folder and manually exported files, and is responsible for securing their device.</li>
-                <li>Once a database file is exported or transferred off the device (e.g., to cloud storage or another device), its further storage takes place outside the Application's control and is governed by the security policies of the chosen service or storage medium.</li>
-                <li><strong>Commitment to Comply with Google Play Families Policy:</strong> The Author commits to full compliance with the Google Play Families Policy. The <strong>PitLane 64: Diecast Catalog</strong> Application is safe for users of all ages, including children and families—it does not collect, process, or share any personal data from children or other users, displays no advertisements, and contains no inappropriate content.</li>
+              <li><strong>Justificación del uso:</strong> Los archivos privados de la aplicación almacenados en la memoria interna del sistema son eliminados de forma irreversible por el sistema Android al desinstalar el programa. Guardar una copia de seguridad local en una carpeta externa seleccionada permite que los datos de la colección y las fotos sobrevivan a la desinstalación de la Aplicación y que, tras volver a instalarla y seleccionar de nuevo dicha carpeta, sean detectados y restaurados automáticamente. La Aplicación tiene acceso únicamente al directorio seleccionado por el Usuario y no escanea ningún otro archivo en el dispositivo.</li>
             </ul>
+          </li>
+          <li><strong>Solicitud de desinstalación de paquetes (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> se utiliza exclusivamente mediante la función «Desinstalar aplicación» disponible en la pantalla de ajustes de la Aplicación. Permite al Usuario iniciar cómodamente el proceso del sistema para eliminar <em>PitLane 64: Diecast Catalog</em> directamente desde el menú, ofreciendo previamente la opción de eliminar únicamente la Aplicación conservando la copia de la base de datos en la carpeta indicada, o borrar también todos los datos locales. Este permiso afecta exclusivamente al propio paquete de la Aplicación y no se utiliza para eliminar ningún otro software.</li>
+        </ul>
 
-            <h2>6. Changes to This Privacy Policy</h2>
-            <p>The Author reserves the right to update this Privacy Policy in the event of changes in applicable laws or the introduction of new features in the Application. Users will be informed of material changes by updating the document at its publication URL and via an update notice in the Application.</p>
+        <h2>5. Seguridad de los datos, copias de seguridad y políticas para familias</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Compromiso de cumplimiento de las políticas relativas a aplicaciones para familias en Google Play (Google Play Families Policy)</strong> – La Aplicación aplica los mecanismos de protección adecuados (filtro familiar), garantizando un entorno seguro para los usuarios más jóvenes mediante el bloqueo de las funciones financieras y de las salidas a un navegador web externo en las cuentas supervisadas.</div></li>
+          <li>El Usuario conserva el control total sobre su copia de seguridad local en la carpeta indicada, así como sobre los archivos exportados manualmente, y es responsable de la seguridad de su dispositivo.</li>
+          <li>Una vez exportado o trasladado el archivo de base de datos fuera del dispositivo (por ejemplo, a un disco en la nube o a otro dispositivo), su almacenamiento posterior se realiza fuera del control de la Aplicación y está sujeto a las normas de seguridad del servicio o soporte elegido por el Usuario.</li>
+        </ul>
 
-            <h2>7. Contact</h2>
-            <p>If you have any questions regarding this Privacy Policy or how the Application operates, please contact us via e-mail at: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
+        <h2>6. Cambios en la Política de Privacidad</h2>
+        <p>El Autor se reserva el derecho a actualizar la presente Política de Privacidad en caso de cambios en la legislación aplicable o de introducción de nuevas funcionalidades en la Aplicación. Se informará a los Usuarios sobre los cambios sustanciales mediante la actualización del documento en su dirección de publicación y mediante un aviso al actualizar la Aplicación.</p>
 
-        <!-- FRANÇAIS -->
-        <section id="sec-fr" class="lang-section" lang="fr">
-            <h1>Politique de Confidentialité de l'application PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Date d'entrée en vigueur :</strong> 31.12.2026</div>
-            <p>La présente Politique de Confidentialité définit les règles de protection de la vie privée et de traitement des informations dans le cadre de l'utilisation de l'application mobile <strong>PitLane 64: Diecast Catalog</strong> (ci-après : l'« Application »), distribuée via la plateforme Google Play.</p>
+        <h2>7. Contacto</h2>
+        <p>Si tiene alguna pregunta sobre la presente Política de Privacidad o el funcionamiento de la Aplicación, póngase en contacto con nosotros a través del correo electrónico: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
 
-            <h2>1. Informations sur l'Auteur et le Responsable du traitement</h2>
+      <!-- ==================== ITALIANO (IT) ==================== -->
+      <article id="lang-it" class="lang-section" lang="it">
+        <h1>Informativa sulla Privacy dell'applicazione PitLane 64: Diecast Catalog</h1>
+        <div class="effective-date">Data di entrata in vigore: 01.01.2027</div>
+        <p class="intro">La presente Informativa sulla Privacy definisce le regole di tutela della riservatezza e di trattamento delle informazioni in relazione all'utilizzo dell'applicazione mobile <strong>PitLane 64: Diecast Catalog</strong> (di seguito: «l'Applicazione»), resa disponibile tramite la piattaforma Google Play.</p>
+
+        <h2>1. Informazioni sull'Autore e sul Titolare</h2>
+        <ul>
+          <li>Il proprietario, autore e fornitore di servizi dell'Applicazione è <strong>Manufaktur@Formy</strong> (di seguito: «l'Autore»).</li>
+          <li>Il contatto con l'Autore per questioni relative alla privacy e al funzionamento dell'Applicazione avviene per via elettronica all'indirizzo e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+        </ul>
+
+        <h2>2. Nessuna raccolta e trattamento di dati personali</h2>
+        <p>L'Applicazione <strong>PitLane 64: Diecast Catalog</strong> è stata progettata secondo il modello <em>Privacy by Design</em> (privacy fin dalla progettazione) nel pieno rispetto della riservatezza dell'Utente. L'Applicazione:</p>
+        <ul>
+          <li>non richiede la creazione di un account, la registrazione né l'accesso (login),</li>
+          <li>non raccoglie, non archivia né elabora su server esterni alcun dato personale degli Utenti (come nome, cognome, indirizzo e-mail, posizione GPS o identificativi pubblicitari univoci del dispositivo),</li>
+          <li>non utilizza strumenti analitici, statistici né di tracciamento del comportamento degli Utenti,</li>
+          <li>non mostra annunci pubblicitari e non utilizza reti pubblicitarie esterne.</li>
+        </ul>
+
+        <h2>3. Archiviazione e trasmissione dei dati</h2>
+        <ul>
+          <li>Tutti i database, i cataloghi delle collezioni, gli elenchi degli obiettivi, le descrizioni dei modellini, le foto e le note inseriti dall'Utente vengono salvati esclusivamente in locale nella memoria del dispositivo dell'Utente e costituiscono sua esclusiva proprietà. L'Autore non ha accesso a tali dati né possibilità di intervenire sul loro contenuto.</li>
+          <li>Tutti i dati numerici relativi ai prezzi di acquisto e al valore stimato dei modellini elaborati nell'ambito delle statistiche locali (settimanali, mensili e annuali) provengono esclusivamente dagli inserimenti effettuati dall'Utente, sono calcolati localmente sul dispositivo e non vengono inviati da nessuna parte né verificati con database di valutazione esterni. Le funzioni delle statistiche finanziarie sono accessibili esclusivamente agli account non supervisionati (maggiorenni) in conformità al filtro famiglia di Google Play.</li>
+          <li>L'Applicazione non invia alcun dato in background né autonomamente a server esterni dell'Autore o di terzi.</li>
+          <li>Il trasferimento di dati tramite la rete Internet avviene esclusivamente a seguito di servizi di sistema o di un'azione diretta e consapevole dell'Utente e si limita a:
             <ul>
-                <li>Le propriétaire, auteur et prestataire de services de l'Application est <strong>Manufaktur@Formy</strong> (ci-après : l'« Auteur »).</li>
-                <li>Vous pouvez contacter l'Auteur pour toute question relative à la confidentialité et au fonctionnement de l'Application par e-mail à l'adresse : <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
+              <li>lo scaricamento degli aggiornamenti del software tramite il negozio Google Play,</li>
+              <li>l'esecuzione manuale da parte dell'Utente della funzione di esportazione o importazione del file del database nella posizione prescelta,</li>
+              <li>l'invio di una query testuale al browser web predefinito installato sul dispositivo al fine di cercare una foto del modellino. Questa funzione è disponibile esclusivamente per gli account non supervisionati (filtro famiglia applicato in conformità alle norme di Google Play). La query al browser di sistema, a seconda dell'immagine cercata dall'Utente, può essere composta dalle frasi o dalla loro combinazione: <code>[nome del modellino]</code>, <code>[nome della serie]</code>, <code>[nome della collezione]</code>, <code>[high resolution]</code> e non contiene alcun dato identificativo dell'Utente o del suo dispositivo. Tale azione viene avviata esclusivamente su esplicita richiesta dell'Utente, mai automaticamente, e l'ulteriore trattamento della query è soggetto all'informativa sulla privacy del browser e del motore di ricerca utilizzati,</li>
+              <li>l'invio di una query testuale facoltativa al browser predefinito di sistema per facilitare la ricerca autonoma del prezzo stimato del modellino (funzione disponibile esclusivamente per gli account non supervisionati). La query si basa esclusivamente sui dati della scheda del modellino integrati dalle frasi <code>«valore stimato prezzo»</code>, non contiene alcun dato identificativo dell'Utente o del suo dispositivo, richiede ogni volta una conferma esplicita da parte dell'Utente e non viene mai inviata automaticamente.</li>
             </ul>
+          </li>
+        </ul>
 
-            <h2>2. Absence de collecte et de traitement de données personnelles</h2>
-            <p>L'Application <strong>PitLane 64: Diecast Catalog</strong> a été conçue selon le principe <em>Privacy by Design</em> (protection de la vie privée dès la conception) dans le plein respect de la confidentialité de l'Utilisateur. L'Application :</p>
+        <h2>4. Autorizzazioni di sistema dell'Applicazione</h2>
+        <p>L'Applicazione utilizza esclusivamente le autorizzazioni e i meccanismi di sistema necessari per svolgere le proprie funzioni fondamentali:</p>
+        <ul>
+          <li><strong>Fotocamera (<code>android.permission.CAMERA</code>):</strong> utilizzata esclusivamente su richiesta dell'Utente per scansionare i nomi dei modellini dalle confezioni o aggiungere foto alla collezione. L'immagine della fotocamera viene elaborata esclusivamente in locale nella memoria del dispositivo – non viene inviata né condivisa da nessuna parte.</li>
+          <li><strong>Accesso alla cartella selezionata tramite Storage Access Framework (SAF – <code>Intent.ACTION_OPEN_DOCUMENT_TREE</code>):</strong> utilizzato esclusivamente per gestire il backup locale della collezione e delle foto nella directory indicata dall'Utente (ad es. il file <code>pitlane64_backup.zip</code>), nonché per l'importazione e l'esportazione manuale del database.
             <ul>
-                <li>ne nécessite ni création de compte, ni inscription, ni connexion,</li>
-                <li>ne collecte, ne stocke ni ne traite aucune donnée personnelle des Utilisateurs sur des serveurs externes (telle que nom, prénom, adresse e-mail, localisation GPS ou identifiants publicitaires uniques de l'appareil),</li>
-                <li>n'utilise aucun outil d'analyse, de statistique ni de suivi du comportement des Utilisateurs,</li>
-                <li>n'affiche aucune publicité et ne fait appel à aucun réseau publicitaire externe.</li>
+              <li><strong>Motivazione dell'utilizzo:</strong> I file privati dell'applicazione archiviati nella memoria interna di sistema vengono eliminati irreversibilmente dal sistema Android durante la disinstallazione del programma. Il salvataggio di un backup locale in una cartella esterna selezionata consente ai dati della collezione e alle foto di sopravvivere alla disinstallazione dell'Applicazione e, dopo una nuova installazione e la riselezione di tale cartella, di essere rilevati e ripristinati automaticamente. L'Applicazione ha accesso esclusivamente alla directory selezionata dall'Utente e non esegue la scansione di nessun altro file sul dispositivo.</li>
             </ul>
+          </li>
+          <li><strong>Richiesta di disinstallazione dei pacchetti (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> utilizzata esclusivamente dalla funzione «Disinstalla applicazione» disponibile nella schermata delle impostazioni dell'Applicazione. Consente all'Utente di avviare comodamente il processo di sistema per la rimozione di <em>PitLane 64: Diecast Catalog</em> direttamente dal menu, offrendo preventivamente la scelta se rimuovere solo l'Applicazione mantenendo il backup del database nella cartella indicata, oppure cancellare anche tutti i dati locali. Tale autorizzazione riguarda esclusivamente il pacchetto dell'Applicazione stessa e non serve a rimuovere nessun altro software.</li>
+        </ul>
 
-            <h2>3. Stockage et transfert des données</h2>
-            <ul>
-                <li>Toutes les bases de données, catalogues de collection, listes d'objectifs, descriptions de modèles, photos et notes saisis par l'Utilisateur sont enregistrés uniquement en local dans la mémoire de l'appareil de l'Utilisateur et demeurent sa propriété exclusive. L'Auteur n'a aucun accès à ces données ni aucune possibilité d'intervenir sur leur contenu.</li>
-                <li>L'Application n'envoie aucune donnée en arrière-plan ni de manière autonome vers des serveurs externes de l'Auteur ou de tiers.</li>
-                <li>Le transfert de données sur Internet intervient uniquement à la suite de services système ou d'une action directe et consciente de l'Utilisateur et se limite à :
-                    <ul>
-                        <li>le téléchargement des mises à jour logicielles via le Google Play Store,</li>
-                        <li>l'enregistrement et la lecture du fichier de sauvegarde de la collection (<code>PitLane64_backup.zip</code>) ainsi que l'exportation ou l'importation manuelle de la base de données dans un dossier choisi par l'Utilisateur,</li>
-                        <li>la transmission d'une requête de recherche textuelle au navigateur web par défaut installé sur l'appareil afin de rechercher une photo du modèle. Selon l'image recherchée par l'Utilisateur, la requête adressée au navigateur système peut se composer des expressions suivantes ou de leur combinaison : <code>[nom du modèle]</code>, <code>[nom de la série]</code>, <code>[nom de la collection]</code>, <code>[high resolution]</code> et ne contient aucune donnée permettant d'identifier l'Utilisateur ou son appareil. Cette opération est déclenchée uniquement à la demande expresse de l'Utilisateur, jamais automatiquement, et le traitement ultérieur de la requête est soumis à la politique de confidentialité du navigateur et du moteur de recherche utilisés.</li>
-                    </ul>
-                </li>
-            </ul>
+        <h2>5. Sicurezza dei dati, backup e norme per le famiglie</h2>
+        <ul>
+          <li><div class="notice-box"><strong>Impegno al rispetto delle norme relative alle applicazioni per le famiglie su Google Play (Google Play Families Policy)</strong> – L'Applicazione adotta adeguati meccanismi di protezione (filtro famiglia), garantendo un ambiente sicuro per gli utenti più giovani mediante il blocco delle funzioni finanziarie e delle uscite verso un browser web esterno sugli account supervisionati.</div></li>
+          <li>L'Utente mantiene il pieno controllo sul proprio backup locale nella cartella indicata nonché sui file esportati manualmente ed è responsabile della sicurezza del proprio dispositivo.</li>
+          <li>Una volta esportato o trasferito il file del database al di fuori del dispositivo (ad es. su un disco cloud o su un altro dispositivo), la sua ulteriore conservazione avviene al di fuori del controllo dell'Applicazione ed è soggetta alle norme di sicurezza del servizio o del supporto scelto dall'Utente.</li>
+        </ul>
 
-            <h2>4. Autorisations système et accès aux fichiers (SAF)</h2>
-            <p>L'Application utilise uniquement les autorisations et les mécanismes système sécurisés nécessaires à l'exécution de ses fonctions principales :</p>
-            <ul>
-                <li><strong>Appareil photo (<code>android.permission.CAMERA</code>) :</strong> utilisé uniquement à la demande de l'Utilisateur pour scanner les noms des modèles sur les emballages ou ajouter des photos à la collection. L'image de l'appareil photo est traitée uniquement en local dans la mémoire de l'appareil et n'est ni envoyée ni partagée où que ce soit.</li>
-                <li><strong>Accès au dossier choisi par l'Utilisateur (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>) :</strong> L'Application ne demande pas d'accès étendu à tous les fichiers de la mémoire de l'appareil. Elle utilise à la place le mécanisme système standard et sécurisé Android Storage Access Framework (SAF), permettant à l'Utilisateur de sélectionner lui-même un dossier spécifique sur l'appareil où est enregistrée la sauvegarde locale de la collection et des photos (<code>PitLane64_backup.zip</code>) et où s'effectuent l'exportation et l'importation de la base de données.
-                    <ul>
-                        <li><em>Justification d'utilisation :</em> Les fichiers privés de l'application stockés dans la mémoire interne du système sont définitivement supprimés par Android lors de la désinstallation du programme. L'enregistrement d'une sauvegarde locale dans un dossier choisi par l'Utilisateur permet aux données de collection et aux photos de survivre à la désinstallation de l'Application, et d'être détectées et restaurées lors d'une réinstallation après nouvelle sélection de ce dossier. L'Application a uniquement accès à ce répertoire choisi et ne scanne ni ne lit aucun autre fichier présent sur l'appareil.</li>
-                    </ul>
-                </li>
-                <li><strong>Demande de suppression de paquets (<code>android.permission.REQUEST_DELETE_PACKAGES</code>) :</strong> utilisée exclusivement par la fonction « Désinstaller l'application » disponible dans l'écran des paramètres de l'Application. Elle permet à l'Utilisateur de lancer facilement le processus système de suppression de <strong>PitLane 64: Diecast Catalog</strong> directement depuis le menu, en lui laissant au préalable le choix de supprimer uniquement l'Application tout en conservant la sauvegarde de la base de données dans le dossier sélectionné, ou d'effacer également toutes les données locales. Cette autorisation concerne uniquement le propre paquet de l'Application et ne sert à supprimer aucun autre logiciel.</li>
-            </ul>
+        <h2>6. Modifiche all'Informativa sulla Privacy</h2>
+        <p>L'Autore si riserva il diritto di aggiornare la presente Informativa sulla Privacy in caso di modifiche alle disposizioni di legge vigenti o di introduzione di nuove funzionalità nell'Applicazione. Gli Utenti saranno informati delle modifiche sostanziali mediante l'aggiornamento del documento al suo indirizzo di pubblicazione e tramite un avviso al momento dell'aggiornamento dell'Applicazione.</p>
 
-            <h2>5. Sécurité des données et sauvegardes</h2>
-            <ul>
-                <li>L'Utilisateur conserve le contrôle total sur sa sauvegarde locale dans le dossier qu'il a choisi ainsi que sur les fichiers exportés manuellement, et est responsable de la sécurisation de son appareil.</li>
-                <li>Une fois un fichier de base de données exporté ou transféré hors de l'appareil (par exemple vers un stockage cloud ou un autre appareil), sa conservation ultérieure s'effectue hors du contrôle de l'Application et est soumise aux règles de sécurité du service ou du support choisi par l'Utilisateur.</li>
-                <li><strong>Engagement à respecter les règles relatives aux applications pour la famille sur Google Play :</strong> L'Auteur s'engage à respecter pleinement les règles du programme « Famille » de Google Play (Google Play Families Policy). L'Application <strong>PitLane 64: Diecast Catalog</strong> est sûre pour les utilisateurs de tout âge, y compris les enfants et les familles : elle ne collecte, ne traite ni ne partage aucune donnée personnelle d'enfants ou d'autres utilisateurs, n'affiche aucune publicité et ne contient aucun contenu inapproprié.</li>
-            </ul>
+        <h2>7. Contatti</h2>
+        <p>In caso di domande relative alla presente Informativa sulla Privacy o al funzionamento dell'Applicazione, si prega di contattarci all'indirizzo e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
+      </article>
+    </main>
 
-            <h2>6. Modifications de la Politique de Confidentialité</h2>
-            <p>L'Auteur se réserve le droit de mettre à jour la présente Politique de Confidentialité en cas d'évolution de la législation applicable ou d'introduction de nouvelles fonctionnalités dans l'Application. Les Utilisateurs seront informés des modifications importantes par la mise à jour du document à son adresse de publication et par une notification lors de la mise à jour de l'Application.</p>
+    <footer>
+      &copy; 2027 Manufaktur@Formy &bull; PitLane 64: Diecast Catalog (<code>io.app.PitLane 64</code>) &bull;
+      <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>
+    </footer>
+  </div>
 
-            <h2>7. Contact</h2>
-            <p>Pour toute question concernant la présente Politique de Confidentialité ou le fonctionnement de l'Application, veuillez nous contacter par e-mail à l'adresse : <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
-
-        <!-- DEUTSCH -->
-        <section id="sec-de" class="lang-section" lang="de">
-            <h1>Datenschutzerklärung der Anwendung PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Datum des Inkrafttretens:</strong> 31.12.2026</div>
-            <p>Diese Datenschutzerklärung legt die Grundsätze zum Schutz der Privatsphäre und zur Verarbeitung von Informationen im Zusammenhang mit der Nutzung der mobilen Anwendung <strong>PitLane 64: Diecast Catalog</strong> (im Folgenden: „Anwendung“) fest, die über die Plattform Google Play bereitgestellt wird.</p>
-
-            <h2>1. Angaben zum Autor und Verantwortlichen</h2>
-            <ul>
-                <li>Eigentümer, Autor und Diensteanbieter der Anwendung ist <strong>Manufaktur@Formy</strong> (im Folgenden: „Autor“).</li>
-                <li>Die Kontaktaufnahme mit dem Autor in Fragen des Datenschutzes und der Funktionsweise der Anwendung erfolgt elektronisch per E-Mail an: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
-            </ul>
-
-            <h2>2. Keine Erhebung und Verarbeitung personenbezogener Daten</h2>
-            <p>Die Anwendung <strong>PitLane 64: Diecast Catalog</strong> wurde nach dem Prinzip <em>Privacy by Design</em> (Datenschutz durch Technikgestaltung) unter voller Wahrung der Privatsphäre des Nutzers entwickelt. Die Anwendung:</p>
-            <ul>
-                <li>erfordert weder eine Kontoerstellung noch eine Registrierung oder Anmeldung,</li>
-                <li>erhebt, speichert oder verarbeitet keinerlei personenbezogene Daten der Nutzer auf externen Servern (wie Vorname, Nachname, E-Mail-Adresse, GPS-Standort oder eindeutige Werbe-IDs des Geräts),</li>
-                <li>verwendet keine Analyse-, Statistik- oder Tracking-Tools zur Verfolgung des Nutzerverhaltens,</li>
-                <li>zeigt keine Werbung an und nutzt keine externen Werbenetzwerke.</li>
-            </ul>
-
-            <h2>3. Speicherung und Übertragung von Daten</h2>
-            <ul>
-                <li>Alle vom Nutzer eingegebenen Datenbanken, Sammlungskataloge, Ziellisten, Modellbeschreibungen, Fotos und Notizen werden ausschließlich lokal im Gerätespeicher des Nutzers gespeichert und bleiben dessen alleiniges Eigentum. Der Autor hat keinerlei Einblick in diese Daten und keine Möglichkeit, in deren Inhalt einzugreifen.</li>
-                <li>Die Anwendung sendet keinerlei Daten im Hintergrund oder selbstständig an externe Server des Autors oder Dritter.</li>
-                <li>Eine Datenübertragung über das Internet erfolgt ausschließlich infolge von Systemdiensten oder einer direkten, bewussten Handlung des Nutzers und beschränkt sich auf:
-                    <ul>
-                        <li>das Herunterladen von Software-Updates über den Google Play Store,</li>
-                        <li>das Speichern und Lesen der lokalen Sicherungskopie der Sammlung (<code>PitLane64_backup.zip</code>) sowie den manuellen Export oder Import der Datenbank in einem vom Nutzer ausgewählten Ordner,</li>
-                        <li>die Übergabe einer Textsuchanfrage an den auf dem Gerät installierten Standard-Webbrowser, um nach einem Foto des Modells zu suchen. Die Anfrage an den Systembrowser kann je nach dem vom Nutzer gesuchten Bild aus folgenden Phrasen oder deren Kombination bestehen: <code>[Modellname]</code>, <code>[Serienname]</code>, <code>[Sammlungsname]</code>, <code>[high resolution]</code> und enthält keinerlei Daten, die den Nutzer oder sein Gerät identifizieren. Dieser Vorgang wird ausschließlich auf ausdrücklichen Wunsch des Nutzers ausgelöst, niemals automatisch, und die weitere Verarbeitung der Anfrage unterliegt den Datenschutzbestimmungen des verwendeten Browsers und der Suchmaschine.</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <h2>4. Systemberechtigungen und Dateizugriff (SAF)</h2>
-            <p>Die Anwendung nutzt ausschließlich Berechtigungen und sichere Systemmechanismen, die zur Ausführung ihrer Grundfunktionen erforderlich sind:</p>
-            <ul>
-                <li><strong>Kamera (<code>android.permission.CAMERA</code>):</strong> wird ausschließlich auf Wunsch des Nutzers verwendet, um Modellnamen von Verpackungen zu scannen oder Fotos zur Sammlung hinzuzufügen. Das Kamerabild wird ausschließlich lokal im Gerätespeicher verarbeitet und nirgendwohin gesendet oder weitergegeben.</li>
-                <li><strong>Zugriff auf einen vom Nutzer ausgewählten Ordner (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>):</strong> Die Anwendung fordert keinen umfassenden Zugriff auf alle Dateien im Gerätespeicher an. Stattdessen nutzt sie das standardmäßige, datenschutzfreundliche Android Storage Access Framework (SAF), mit dem der Nutzer selbst einen bestimmten Ordner auf dem Gerät auswählen kann, in dem die lokale Sicherungskopie der Sammlung und Fotos (<code>PitLane64_backup.zip</code>) gespeichert sowie der Datenbank-Export und -Import durchgeführt wird.
-                    <ul>
-                        <li><em>Begründung der Nutzung:</em> Private Anwendungsdateien, die im internen Systemspeicher abgelegt sind, werden bei der Deinstallation des Programms von Android unwiederbringlich gelöscht. Durch das Speichern einer lokalen Sicherungskopie in einem vom Nutzer gewählten Ordner bleiben Sammlungsdaten und Fotos auch nach der Deinstallation der Anwendung erhalten und werden nach einer Neuinstallation und erneuter Auswahl dieses Ordners erkannt und wiederhergestellt. Die Anwendung hat ausschließlich Zugriff auf dieses eine ausgewählte Verzeichnis und scannt oder liest keine anderen Dateien auf dem Gerät.</li>
-                    </ul>
-                </li>
-                <li><strong>Anforderung zum Deinstallieren von Paketen (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> wird ausschließlich von der Funktion „App deinstallieren“ im Einstellungsbildschirm der Anwendung genutzt. Sie ermöglicht es dem Nutzer, den Systemprozess zum Entfernen von <strong>PitLane 64: Diecast Catalog</strong> bequem direkt aus dem Menü heraus zu starten, wobei zuvor die Wahl besteht, entweder nur die Anwendung unter Beibehaltung der Datenbanksicherung im gewählten Ordner zu entfernen oder auch alle lokalen Daten zu löschen. Diese Berechtigung bezieht sich ausschließlich auf das eigene Paket der Anwendung und dient nicht zum Entfernen anderer Software.</li>
-            </ul>
-
-            <h2>5. Datensicherheit und Sicherungskopien</h2>
-            <ul>
-                <li>Der Nutzer behält die volle Kontrolle über seine lokale Sicherungskopie in dem von ihm gewählten Ordner sowie über manuell exportierte Dateien und ist für die Sicherung seines Geräts verantwortlich.</li>
-                <li>Nach dem Exportieren oder Übertragen einer Datenbankdatei außerhalb des Geräts (z. B. in einen Cloud-Speicher oder auf ein anderes Gerät) erfolgt deren weitere Speicherung außerhalb der Kontrolle der Anwendung und unterliegt den Sicherheitsbestimmungen des vom Nutzer gewählten Dienstes oder Speichermediums.</li>
-                <li><strong>Verpflichtung zur Einhaltung der Google Play-Richtlinien für familienfreundliche Apps:</strong> Der Autor verpflichtet sich zur vollständigen Einhaltung der Google Play-Richtlinien für familienfreundliche Apps (Google Play Families Policy). Die Anwendung <strong>PitLane 64: Diecast Catalog</strong> ist für Nutzer jeden Alters, einschließlich Kindern und Familien, sicher – sie erhebt, verarbeitet oder teilt keinerlei personenbezogene Daten von Kindern oder anderen Nutzern, zeigt keine Werbung an und enthält keine unangemessenen Inhalte.</li>
-            </ul>
-
-            <h2>6. Änderungen der Datenschutzerklärung</h2>
-            <p>Der Autor behält sich das Recht vor, diese Datenschutzerklärung bei Änderungen geltender Rechtsvorschriften oder bei Einführung neuer Funktionen in der Anwendung zu aktualisieren. Über wesentliche Änderungen werden die Nutzer durch Aktualisierung des Dokuments unter seiner Veröffentlichungsadresse sowie durch einen Hinweis beim Update der Anwendung informiert.</p>
-
-            <h2>7. Kontakt</h2>
-            <p>Bei Fragen zu dieser Datenschutzerklärung oder zur Funktionsweise der Anwendung wenden Sie sich bitte per E-Mail an: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
-
-        <!-- ESPAÑOL -->
-        <section id="sec-es" class="lang-section" lang="es">
-            <h1>Política de Privacidad de la aplicación PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Fecha de entrada en vigor:</strong> 31.12.2026</div>
-            <p>La presente Política de Privacidad establece las normas de protección de la privacidad y tratamiento de la información en relación con el uso de la aplicación móvil <strong>PitLane 64: Diecast Catalog</strong> (en adelante, la «Aplicación»), distribuida a través de la plataforma Google Play.</p>
-
-            <h2>1. Información sobre el Autor y Responsable</h2>
-            <ul>
-                <li>El propietario, autor y prestador de servicios de la Aplicación es <strong>Manufaktur@Formy</strong> (en adelante, el «Autor»).</li>
-                <li>El contacto con el Autor en asuntos relacionados con la privacidad y el funcionamiento de la Aplicación se realiza por vía electrónica a través del correo electrónico: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
-            </ul>
-
-            <h2>2. Ausencia de recopilación y tratamiento de datos personales</h2>
-            <p>La Aplicación <strong>PitLane 64: Diecast Catalog</strong> ha sido diseñada bajo el modelo <em>Privacy by Design</em> (privacidad desde el diseño) respetando plenamente la privacidad del Usuario. La Aplicación:</p>
-            <ul>
-                <li>no requiere creación de cuenta, registro ni inicio de sesión,</li>
-                <li>no recopila, almacena ni procesa en servidores externos ningún dato personal de los Usuarios (como nombre, apellidos, dirección de correo electrónico, ubicación GPS o identificadores publicitarios únicos del dispositivo),</li>
-                <li>no utiliza herramientas de análisis, estadísticas ni de seguimiento del comportamiento de los Usuarios,</li>
-                <li>no muestra anuncios ni utiliza redes publicitarias externas.</li>
-            </ul>
-
-            <h2>3. Almacenamiento y transferencia de datos</h2>
-            <ul>
-                <li>Todas las bases de datos, catálogos de colecciones, listas de objetivos, descripciones de modelos, fotos y notas introducidas por el Usuario se guardan exclusivamente de forma local en la memoria del dispositivo del Usuario y son de su exclusiva propiedad. El Autor no tiene acceso a estos datos ni posibilidad de intervenir en su contenido.</li>
-                <li>La Aplicación no envía ningún dato en segundo plano ni de forma autónoma a servidores externos del Autor o de terceros.</li>
-                <li>La transferencia de datos a través de Internet se produce únicamente como resultado de servicios del sistema o de una acción directa y consciente del Usuario y se limita a:
-                    <ul>
-                        <li>la descarga de actualizaciones de software a través de Google Play Store,</li>
-                        <li>el guardado y la lectura de la copia de seguridad local de la colección (<code>PitLane64_backup.zip</code>), así como la exportación o importación manual de la base de datos en una carpeta elegida por el Usuario,</li>
-                        <li>el envío de una consulta de búsqueda de texto al navegador web predeterminado instalado en el dispositivo con el fin de buscar una foto del modelo. La consulta al navegador del sistema, dependiendo de la imagen que busque el Usuario, puede consistir en las siguientes frases o una combinación de ellas: <code>[nombre del modelo]</code>, <code>[nombre de la serie]</code>, <code>[nombre de la colección]</code>, <code>[high resolution]</code> y no contiene ningún dato que identifique al Usuario ni a su dispositivo. Esta acción se inicia exclusivamente a petición expresa del Usuario, nunca de forma automática, y el tratamiento posterior de la consulta está sujeto a la política de privacidad del navegador y del motor de búsqueda utilizados.</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <h2>4. Permisos del sistema y acceso a archivos (SAF)</h2>
-            <p>La Aplicación utiliza únicamente los permisos y mecanismos seguros del sistema necesarios para realizar sus funciones básicas:</p>
-            <ul>
-                <li><strong>Cámara (<code>android.permission.CAMERA</code>):</strong> se utiliza únicamente a petición del Usuario para escanear los nombres de los modelos en los envases o añadir fotos a la colección. La imagen de la cámara se procesa exclusivamente de forma local en la memoria del dispositivo y nunca se envía ni se comparte en ningún lugar.</li>
-                <li><strong>Acceso a una carpeta seleccionada por el Usuario (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>):</strong> La Aplicación no solicita acceso amplio a todos los archivos del almacenamiento del dispositivo. En su lugar, utiliza el mecanismo estándar y seguro Storage Access Framework (SAF) de Android, que permite al Usuario elegir explícitamente una carpeta específica en el dispositivo donde se guarda la copia de seguridad local de la colección y las fotos (<code>PitLane64_backup.zip</code>) y donde se realiza la exportación e importación de la base de datos.
-                    <ul>
-                        <li><em>Justificación de uso:</em> Los archivos privados de la aplicación almacenados en la memoria interna del sistema son eliminados de forma permanente por Android al desinstalar el programa. Guardar una copia de seguridad local en una carpeta elegida por el Usuario permite que los datos de la colección y las fotos sobrevivan a la desinstalación de la Aplicación y sean detectados y restaurados tras su reinstalación una vez que el Usuario vuelva a seleccionar dicha carpeta. La Aplicación solo tiene acceso a ese único directorio seleccionado y nunca escanea ni lee ningún otro archivo del dispositivo.</li>
-                    </ul>
-                </li>
-                <li><strong>Solicitud de desinstalación de paquetes (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> utilizada exclusivamente por la función «Desinstalar aplicación» disponible en la pantalla de ajustes de la Aplicación. Permite al Usuario iniciar cómodamente el proceso del sistema para eliminar <strong>PitLane 64: Diecast Catalog</strong> directamente desde el menú, ofreciendo previamente la opción de eliminar solo la Aplicación conservando la copia de seguridad de la base de datos en la carpeta elegida, o borrar también todos los datos locales. Este permiso se aplica únicamente al propio paquete de la Aplicación y no se utiliza para eliminar ningún otro software.</li>
-            </ul>
-
-            <h2>5. Seguridad de los datos y copias de seguridad</h2>
-            <ul>
-                <li>El Usuario mantiene el control total sobre su copia de seguridad local en la carpeta elegida por él mismo y sobre los archivos exportados manualmente, y es responsable de proteger su dispositivo.</li>
-                <li>Una vez exportado o transferido un archivo de base de datos fuera del dispositivo (por ejemplo, a un almacenamiento en la nube o a otro dispositivo), su almacenamiento posterior queda fuera del control de la Aplicación y está sujeto a las normas de seguridad del servicio o soporte elegido por el Usuario.</li>
-                <li><strong>Compromiso de cumplimiento de las políticas para familias de Google Play:</strong> El Autor se compromete al pleno cumplimiento de la Política de Familias de Google Play (Google Play Families Policy). La Aplicación <strong>PitLane 64: Diecast Catalog</strong> es segura para usuarios de todas las edades, incluidos niños y familias: no recopila, procesa ni comparte ningún dato personal de niños ni de otros usuarios, no muestra anuncios y no contiene ningún contenido inapropiado.</li>
-            </ul>
-
-            <h2>6. Cambios en la Política de Privacidad</h2>
-            <p>El Autor se reserva el derecho de actualizar la presente Política de Privacidad en caso de cambios en la legislación aplicable o de incorporación de nuevas funcionalidades en la Aplicación. Se informará a los Usuarios de los cambios importantes mediante la actualización del documento en su dirección de publicación y un aviso al actualizar la Aplicación.</p>
-
-            <h2>7. Contacto</h2>
-            <p>Si tiene alguna pregunta sobre la presente Política de Privacidad o el funcionamiento de la Aplicación, póngase en contacto a través del correo electrónico: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
-
-        <!-- ITALIANO -->
-        <section id="sec-it" class="lang-section" lang="it">
-            <h1>Informativa sulla Privacy dell'applicazione PitLane 64: Diecast Catalog</h1>
-            <div class="effective-date"><strong>Data di entrata in vigore:</strong> 31.12.2026</div>
-            <p>La presente Informativa sulla Privacy definisce le regole per la tutela della privacy e il trattamento delle informazioni in relazione all'utilizzo dell'applicazione mobile <strong>PitLane 64: Diecast Catalog</strong> (di seguito: l'«Applicazione»), distribuita tramite la piattaforma Google Play.</p>
-
-            <h2>1. Informazioni sull'Autore e Titolare</h2>
-            <ul>
-                <li>Il proprietario, autore e fornitore di servizi dell'Applicazione è <strong>Manufaktur@Formy</strong> (di seguito: l'«Autore»).</li>
-                <li>Il contatto con l'Autore per questioni relative alla privacy e al funzionamento dell'Applicazione avviene per via elettronica all'indirizzo e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</li>
-            </ul>
-
-            <h2>2. Nessuna raccolta e trattamento di dati personali</h2>
-            <p>L'Applicazione <strong>PitLane 64: Diecast Catalog</strong> è stata progettata secondo il modello <em>Privacy by Design</em> (privacy fin dalla progettazione) nel pieno rispetto della riservatezza dell'Utente. L'Applicazione:</p>
-            <ul>
-                <li>non richiede creazione di account, registrazione né accesso (login),</li>
-                <li>non raccoglie, non archivia né elabora su server esterni alcun dato personale degli Utenti (come nome, cognome, indirizzo e-mail, posizione GPS o identificatori pubblicitari univoci del dispositivo),</li>
-                <li>non utilizza strumenti di analisi, statistici né di tracciamento del comportamento degli Utenti,</li>
-                <li>non mostra annunci pubblicitari e non si avvale di reti pubblicitarie esterne.</li>
-            </ul>
-
-            <h2>3. Archiviazione e trasferimento dei dati</h2>
-            <ul>
-                <li>Tutti i database, i cataloghi di collezioni, le liste di obiettivi, le descrizioni di modellini, le foto e le note inseriti dall'Utente vengono salvati esclusivamente in locale nella memoria del dispositivo dell'Utente e restano di sua esclusiva proprietà. L'Autore non ha alcun accesso a tali dati né possibilità di intervenire sul loro contenuto.</li>
-                <li>L'Applicazione non invia alcun dato in background né autonomamente verso server esterni dell'Autore o di terze parti.</li>
-                <li>Il trasferimento di dati tramite Internet avviene esclusivamente a seguito di servizi di sistema o di un'azione diretta e consapevole dell'Utente e si limita a:
-                    <ul>
-                        <li>scaricare gli aggiornamenti del software tramite Google Play Store,</li>
-                        <li>salvare e leggere il file di backup locale della collezione (<code>PitLane64_backup.zip</code>) nonché eseguire manualmente l'esportazione o l'importazione del database in una cartella scelta dall'Utente,</li>
-                        <li>trasmettere una query di ricerca testuale al browser web predefinito installato sul dispositivo al fine di cercare una foto del modellino. La query al browser di sistema, a seconda dell'immagine cercata dall'Utente, può essere composta dalle seguenti frasi o da una loro combinazione: <code>[nome del modello]</code>, <code>[nome della serie]</code>, <code>[nome della collezione]</code>, <code>[high resolution]</code> e non contiene alcun dato che identifichi l'Utente o il suo dispositivo. Questa operazione viene avviata esclusivamente su esplicita richiesta dell'Utente, mai automaticamente, e l'ulteriore elaborazione della query è soggetta all'informativa sulla privacy del browser e del motore di ricerca utilizzati.</li>
-                    </ul>
-                </li>
-            </ul>
-
-            <h2>4. Autorizzazioni di sistema e accesso ai file (SAF)</h2>
-            <p>L'Applicazione utilizza esclusivamente le autorizzazioni e i meccanismi di sistema sicuri necessari allo svolgimento delle sue funzioni principali:</p>
-            <ul>
-                <li><strong>Fotocamera (<code>android.permission.CAMERA</code>):</strong> utilizzata esclusivamente su richiesta dell'Utente per scansionare i nomi dei modellini dalle confezioni o aggiungere foto alla collezione. L'immagine della fotocamera viene elaborata esclusivamente in locale nella memoria del dispositivo e non viene mai inviata né condivisa altrove.</li>
-                <li><strong>Accesso a una cartella scelta dall'Utente (Storage Access Framework – <code>ACTION_OPEN_DOCUMENT_TREE</code>):</strong> L'Applicazione non richiede un accesso esteso a tutti i file nella memoria del dispositivo. Utilizza invece il meccanismo di sistema standard e sicuro Android Storage Access Framework (SAF), che consente all'Utente di scegliere autonomamente una cartella specifica sul dispositivo in cui salvare il backup locale della collezione e delle foto (<code>PitLane64_backup.zip</code>) ed eseguire l'esportazione e l'importazione del database.
-                    <ul>
-                        <li><em>Giustificazione d'uso:</em> I file privati dell'applicazione archiviati nella memoria interna di sistema vengono eliminati definitivamente da Android durante la disinstallazione del programma. Il salvataggio di un backup locale in una cartella scelta dall'Utente consente ai dati della collezione e alle foto di sopravvivere alla disinstallazione dell'Applicazione e di essere rilevati e ripristinati dopo la reinstallazione una volta riselezionata tale cartella. L'Applicazione ha accesso esclusivamente a quell'unica directory selezionata e non scansiona né legge alcun altro file presente sul dispositivo.</li>
-                    </ul>
-                </li>
-                <li><strong>Richiesta di disinstallazione pacchetti (<code>android.permission.REQUEST_DELETE_PACKAGES</code>):</strong> utilizzata esclusivamente dalla funzione «Disinstalla applicazione» disponibile nella schermata delle impostazioni dell'Applicazione. Consente all'Utente di avviare comodamente il processo di sistema per rimuovere <strong>PitLane 64: Diecast Catalog</strong> direttamente dal menu, offrendo prima la scelta se rimuovere solo l'Applicazione mantenendo il backup del database nella cartella scelta, oppure cancellare anche tutti i dati locali. Questa autorizzazione riguarda esclusivamente il pacchetto dell'Applicazione stessa e non viene utilizzata per rimuovere alcun altro software.</li>
-            </ul>
-
-            <h2>5. Sicurezza dei dati e backup</h2>
-            <ul>
-                <li>L'Utente mantiene il pieno controllo sul proprio backup locale nella cartella da lui scelta e sui file esportati manualmente, ed è responsabile della protezione del proprio dispositivo.</li>
-                <li>Una volta esportato o trasferito un file di database al di fuori del dispositivo (ad es. su un archivio cloud o su un altro dispositivo), la sua ulteriore conservazione avviene al di fuori del controllo dell'Applicazione ed è soggetta alle norme di sicurezza del servizio o del supporto scelto dall'Utente.</li>
-                <li><strong>Impegno a rispettare le norme per le app per la famiglia di Google Play:</strong> L'Autore si impegna al pieno rispetto delle Norme per la famiglia di Google Play (Google Play Families Policy). L'Applicazione <strong>PitLane 64: Diecast Catalog</strong> è sicura per gli utenti di tutte le età, compresi bambini e famiglie: non raccoglie, non elabora né condivide alcun dato personale di bambini o altri utenti, non mostra annunci pubblicitari e non contiene alcun contenuto inappropriato.</li>
-            </ul>
-
-            <h2>6. Modifiche all'Informativa sulla Privacy</h2>
-            <p>L'Autore si riserva il diritto di aggiornare la presente Informativa sulla Privacy in caso di modifiche alle leggi applicabili o di introduzione di nuove funzionalità nell'Applicazione. Gli Utenti saranno informati delle modifiche rilevanti tramite l'aggiornamento del documento al suo indirizzo di pubblicazione e un avviso al momento dell'aggiornamento dell'Applicazione.</p>
-
-            <h2>7. Contatti</h2>
-            <p>Per qualsiasi domanda relativa alla presente Informativa sulla Privacy o al funzionamento dell'Applicazione, si prega di contattare l'indirizzo e-mail: <a href="mailto:mlewon79@gmail.com">mlewon79@gmail.com</a>.</p>
-        </section>
-
-        <div class="footer">
-            &copy; 2026 Manufaktur@Formy &mdash; PitLane 64: Diecast Catalog
-        </div>
-    </div>
-
-    <script>
-        function setLang(lang) {
-            const supported = ['pl', 'en', 'fr', 'de', 'es', 'it'];
-            if (!supported.includes(lang)) lang = 'en';
-
-            document.querySelectorAll('.lang-section').forEach(sec => {
-                sec.classList.remove('active');
-            });
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
-
-            const targetSec = document.getElementById('sec-' + lang);
-            const targetBtn = document.querySelector('.lang-btn[data-lang="' + lang + '"]');
-            if (targetSec) targetSec.classList.add('active');
-            if (targetBtn) targetBtn.classList.add('active');
-
-            document.documentElement.lang = lang;
-            if (history.replaceState) {
-                history.replaceState(null, '', '?lang=' + lang);
-            }
-        }
-
-        (function initLang() {
-            const params = new URLSearchParams(window.location.search);
-            const urlLang = (params.get('lang') || '').toLowerCase();
-            if (urlLang) {
-                setLang(urlLang);
-                return;
-            }
-            const browserLang = (navigator.language || 'pl').slice(0, 2).toLowerCase();
-            const supported = ['pl', 'en', 'fr', 'de', 'es', 'it'];
-            setLang(supported.includes(browserLang) ? browserLang : 'en');
-        })();
-    </script>
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang-section').forEach(function(el) {
+        el.classList.remove('active');
+      });
+      document.querySelectorAll('.lang-btn').forEach(function(btn) {
+        btn.classList.remove('active');
+      });
+      var target = document.getElementById('lang-' + lang);
+      if (target) {
+        target.classList.add('active');
+      }
+      var activeBtn = document.querySelector('.lang-btn[data-lang="' + lang + '"]');
+      if (activeBtn) {
+        activeBtn.classList.add('active');
+      }
+      document.documentElement.lang = lang;
+    }
+  </script>
 </body>
 </html>
